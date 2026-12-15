@@ -1,0 +1,6 @@
+data/*.csv
+data/*.db
+models/
+reports/test_split.csv
+__pycache__/
+.venv/

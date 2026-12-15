@@ -1,0 +1,98 @@
+{
+  "dataset": {
+    "rows": 7043,
+    "churn_rate": 0.2654,
+    "train_rows": 5634,
+    "test_rows": 1409
+  },
+  "cv_benchmark": [
+    {
+      "model": "logistic_regression",
+      "roc_auc_mean": 0.8445,
+      "roc_auc_std": 0.0127,
+      "pr_auc_mean": 0.6573,
+      "pr_auc_std": 0.016,
+      "recall_mean": 0.7799,
+      "recall_std": 0.0332,
+      "precision_mean": 0.5255,
+      "precision_std": 0.0211,
+      "f1_mean": 0.6277,
+      "f1_std": 0.0234
+    },
+    {
+      "model": "random_forest",
+      "roc_auc_mean": 0.8395,
+      "roc_auc_std": 0.0082,
+      "pr_auc_mean": 0.6378,
+      "pr_auc_std": 0.0249,
+      "recall_mean": 0.6589,
+      "recall_std": 0.0258,
+      "precision_mean": 0.5958,
+      "precision_std": 0.0202,
+      "f1_mean": 0.6255,
+      "f1_std": 0.0198
+    },
+    {
+      "model": "xgboost",
+      "roc_auc_mean": 0.8415,
+      "roc_auc_std": 0.0108,
+      "pr_auc_mean": 0.6481,
+      "pr_auc_std": 0.0283,
+      "recall_mean": 0.6047,
+      "recall_std": 0.0259,
+      "precision_mean": 0.6066,
+      "precision_std": 0.0229,
+      "f1_mean": 0.6052,
+      "f1_std": 0.0177
+    }
+  ],
+  "xgboost_tuning": {
+    "cv_roc_auc": 0.8473,
+    "best_params": {
+      "colsample_bytree": 0.5610439773503366,
+      "learning_rate": 0.02907730652732417,
+      "max_depth": 2,
+      "min_child_weight": 1,
+      "n_estimators": 476,
+      "reg_lambda": 1.9741504223018518,
+      "subsample": 0.6002081507981263
+    },
+    "n_iter": 40
+  },
+  "threshold": {
+    "method": "highest threshold with recall >= 0.78 on 5-fold out-of-fold predictions (train only)",
+    "value": 0.375,
+    "oof_metrics": {
+      "threshold": 0.375,
+      "roc_auc": 0.8466,
+      "pr_auc": 0.6576,
+      "recall": 0.7833,
+      "precision": 0.533,
+      "f1": 0.6343
+    }
+  },
+  "test_xgboost_default_threshold": {
+    "threshold": 0.5,
+    "roc_auc": 0.8438,
+    "pr_auc": 0.6641,
+    "recall": 0.6791,
+    "precision": 0.5695,
+    "f1": 0.6195
+  },
+  "test_xgboost_tuned_threshold": {
+    "threshold": 0.375,
+    "roc_auc": 0.8438,
+    "pr_auc": 0.6641,
+    "recall": 0.7888,
+    "precision": 0.5139,
+    "f1": 0.6224
+  },
+  "test_logistic_regression_baseline": {
+    "threshold": 0.5,
+    "roc_auc": 0.844,
+    "pr_auc": 0.6517,
+    "recall": 0.7968,
+    "precision": 0.5068,
+    "f1": 0.6195
+  }
+}

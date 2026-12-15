@@ -1,0 +1,5 @@
+risk_tier,customers,actual_churn_rate
+Low,835,0.0946
+Watch,128,0.3203
+High,292,0.4829
+Very high,154,0.7338

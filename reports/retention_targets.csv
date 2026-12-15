@@ -1,0 +1,1410 @@
+customerID,churn_probability,risk_tier,flag_for_retention,top_reasons,Contract,tenure,MonthlyCharges,actually_churned
+5178-LMXOP,0.9148,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,95.1,1
+0295-PPHDO,0.9141,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,95.45,1
+1069-XAIEM,0.9051,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,85.05,1
+0970-ETWGE,0.9032,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,89.55,1
+9248-OJYKK,0.9026,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,76.45,1
+4415-IJZTP,0.9022,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,74.5,1
+2609-IAICY,0.9022,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,77.15,1
+3722-WPXTK,0.9019,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,88.35,1
+8375-DKEBR,0.8987,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.6,1
+5376-DEQCP,0.8987,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,70.6,1
+3244-DCJWY,0.8987,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,70.25,1
+2514-GINMM,0.8932,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,79.5,1
+1820-TQVEV,0.8923,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.55,1
+9804-ICWBG,0.8923,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.9,1
+5542-TBBWB,0.8923,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.9,0
+3716-BDVDB,0.8923,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.1,1
+6230-BSUXY,0.8899,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,85.0,1
+9057-SIHCH,0.889,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; tenure_bucket=0-6m,Month-to-month,3,96.6,1
+6023-YEBUP,0.8873,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,3,100.95,1
+0679-IDSTG,0.8872,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.25,1
+7180-PISOG,0.8872,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,74.5,1
+7409-KIUTL,0.8845,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,71.0,1
+1143-NMNQJ,0.8774,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,2,85.7,1
+2202-CUYXZ,0.8773,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,84.85,1
+3422-LYEPQ,0.8767,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,71.0,1
+1853-UDXBW,0.8767,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,70.0,1
+4750-ZRXIU,0.8752,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,4,84.6,1
+8380-PEFPE,0.8739,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,71.65,1
+8593-WHYHV,0.8736,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,3,85.3,1
+2545-EBUPK,0.8725,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,2,84.05,0
+3707-GNWHM,0.8724,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,74.25,1
+5196-SGOAK,0.8716,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,75.7,1
+0390-DCFDQ,0.8706,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,70.45,1
+8739-XNIKG,0.8698,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,84.0,0
+1400-MMYXY,0.8692,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,3,105.9,1
+1628-BIZYP,0.8683,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,85.0,0
+3519-ZKXGG,0.8627,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,75.85,1
+8258-GSTJK,0.8622,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,77.0,1
+9507-EXLTT,0.8566,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,79.35,1
+4229-CZMLL,0.8566,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,74.9,1
+8443-ZRDBZ,0.8566,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,76.05,1
+1320-HTRDR,0.8563,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,75.5,1
+7817-BOQPW,0.8562,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,75.55,1
+8775-ERLNB,0.8545,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,74.3,0
+6372-RFVNS,0.8537,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,78.8,1
+6630-UJZMY,0.8535,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,83.25,0
+8884-ADFVN,0.8532,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,101.95,1
+8821-XNHVZ,0.8531,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,80.05,1
+4587-VVTOX,0.8502,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; tenure_bucket=0-6m,Month-to-month,6,105.3,1
+2867-UIMSS,0.8501,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,80.5,1
+8161-QYMTT,0.8493,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,94.1,0
+8083-YTZES,0.8473,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,74.35,1
+2254-DLXRI,0.8462,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,79.15,0
+2865-TCHJW,0.8456,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,89.2,1
+5186-SAMNZ,0.8455,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,69.5,1
+4090-KPJIP,0.8449,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,74.95,0
+9611-CTWIH,0.8443,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,3,89.45,1
+7181-BQYBV,0.8432,Very high,1,tenure=1; Contract=Month-to-month; tenure_bucket=0-6m,Month-to-month,1,102.45,1
+5167-ZFFMM,0.8413,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,90.85,1
+6861-XWTWQ,0.8412,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,99.25,1
+0841-NULXI,0.8408,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,35.55,1
+4927-WWOOZ,0.8399,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,91.45,0
+2034-GDRCN,0.8391,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,2,90.4,1
+5052-PNLOS,0.8354,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,105.35,1
+3063-QFSZL,0.8354,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,55.4,1
+4806-KEXQR,0.8344,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,4,79.9,1
+1768-ZAIFU,0.8343,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,25.2,1
+3877-JRJIP,0.8341,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,59.85,1
+1448-PWKYE,0.8312,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,80.0,1
+6857-VWJDT,0.8311,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,95.65,1
+6910-HADCM,0.8305,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,76.35,1
+9940-RHLFB,0.8305,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,75.3,1
+4342-HENTK,0.8302,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.65,1
+5501-TVMGM,0.8295,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,55.25,0
+4713-LZDRV,0.8287,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,79.6,1
+1024-GUALD,0.8285,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,24.8,1
+0235-KGSLC,0.8284,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,85.55,1
+8622-ZLFKO,0.8256,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,6,90.75,0
+3721-CNEYS,0.8236,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.95,1
+8752-STIVR,0.8211,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,79.0,1
+6077-BDPXA,0.8185,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,70.15,0
+3006-XIMLN,0.8173,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,94.2,1
+2959-MJHIC,0.8159,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,80.35,1
+8245-UMPYT,0.8146,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,16,96.4,1
+9717-QEBGU,0.8116,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.3,0
+8361-LTMKD,0.8114,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,74.4,1
+2027-FECZV,0.8109,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,12,106.7,1
+9878-TNQGW,0.8101,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,2,80.95,1
+6979-ZNSFF,0.8085,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,87.05,1
+8445-DNBAE,0.8073,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,50.05,0
+6047-YHPVI,0.8051,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,69.7,1
+7235-NXZCP,0.8049,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,74.85,1
+3750-CKVKH,0.8047,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,67.75,1
+3320-VEOYC,0.8045,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,14,95.6,0
+1980-KXVPM,0.8033,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,75.05,1
+5382-SOYZL,0.799,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,22,95.1,0
+7130-VTEWQ,0.7984,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,75.75,1
+6608-QQLVK,0.7981,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,50.5,1
+0655-RBDUG,0.7956,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,7,98.05,1
+6969-MVBAI,0.7956,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,90.1,0
+2077-MPJQO,0.7893,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,75.4,0
+9752-ZNQUT,0.7886,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,48.6,0
+4983-CCWMC,0.7879,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,69.6,0
+7249-WBIYX,0.7871,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,10,85.6,1
+2485-ITVKB,0.7867,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,35.1,1
+2057-ZBLPD,0.786,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,21,86.5,1
+9221-OTIVJ,0.7858,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,14,104.85,1
+4115-NZRKS,0.7823,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,89.15,0
+8541-QVFKM,0.7814,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,73.5,0
+4317-VTEOA,0.7801,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,50.75,1
+7354-OIJLX,0.78,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,75.85,0
+0004-TLHLJ,0.7795,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,73.9,1
+6856-RAURS,0.7788,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,74.9,0
+2495-INZWQ,0.7786,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,44.55,1
+0616-ATFGB,0.7786,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,25.05,1
+5159-YFPKQ,0.7778,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,75.8,1
+2985-FMWYF,0.7774,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,23,93.5,0
+5692-FPTAH,0.7765,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.4,1
+8873-GLDMH,0.7749,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,73.85,0
+8397-MVTAZ,0.7734,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,34,100.05,1
+9685-WKZGT,0.772,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,14,74.95,1
+8132-YPVBX,0.7711,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,85.95,0
+7005-CCBKV,0.771,Very high,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,6,84.4,1
+9334-GWGOW,0.771,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,7,74.85,0
+6000-APYLU,0.7706,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,80.8,1
+5628-FCGYG,0.7697,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,21,84.1,0
+4237-RLAQD,0.7672,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.85,1
+7663-RGWBC,0.7672,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,44.15,1
+5133-POWUA,0.7672,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.8,0
+2386-LAHRK,0.7667,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,53.5,1
+3030-YDNRM,0.7653,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,74.85,0
+8080-DDEMJ,0.7651,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.1,1
+4706-DGAHW,0.7651,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.2,0
+7218-HKQFK,0.7647,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,94.2,1
+9227-LUNBG,0.7643,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,24.6,1
+9747-DDZOS,0.7641,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,73.5,1
+5698-BQJOH,0.7613,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,94.4,1
+9741-YLNTD,0.7609,Very high,1,tenure_bucket=0-6m; InternetService=Fiber optic; Contract=Month-to-month,Month-to-month,6,87.95,0
+4301-VVZKA,0.7589,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,16,75.4,0
+3199-XGZCY,0.7588,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,75.25,0
+4735-ASGMA,0.7586,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,26,98.35,1
+5442-BHQNG,0.7586,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.35,0
+2845-HSJCY,0.7583,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,14,87.25,1
+6899-PPEEA,0.758,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,37,96.55,1
+3334-CTHOL,0.7579,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.95,1
+9576-ANLXO,0.7567,Very high,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,69.55,1
+1942-OQFRW,0.756,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,44.0,0
+7209-JCUDS,0.756,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,10,94.9,1
+3672-YITQD,0.7538,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,36,84.1,1
+6328-ZPBGN,0.7525,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,11,95.15,1
+2439-LYPMQ,0.7519,Very high,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,38,102.6,0
+7363-QTBIW,0.7518,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,79.75,0
+8280-MQRQN,0.7509,Very high,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,50.45,1
+4445-ZJNMU,0.7506,Very high,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,9,99.3,0
+1731-TVIUK,0.7496,High,1,Contract=Month-to-month; tenure_bucket=0-6m; InternetService=Fiber optic,Month-to-month,4,93.5,1
+3908-BLSYF,0.7495,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,83.9,1
+8266-VBFQL,0.7492,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,90.4,0
+1751-NCDLI,0.7475,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,46,98.85,0
+3338-CVVEH,0.7465,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,12,94.55,0
+5419-CONWX,0.7462,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,99.8,1
+4029-HPFVY,0.7458,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,70.3,0
+0871-URUWO,0.7432,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,13,102.25,1
+7273-TEFQD,0.742,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,41.15,1
+2761-OCIAX,0.7412,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,74.7,1
+2737-YNGYW,0.74,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,80.55,1
+1867-BDVFH,0.7337,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,11,74.35,1
+0876-WDUUZ,0.7306,High,1,tenure_bucket=0-6m; InternetService=Fiber optic; Contract=Month-to-month,Month-to-month,5,85.4,1
+5380-WJKOV,0.7301,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,34,106.35,1
+6892-XPFPU,0.727,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,104.25,1
+2754-SDJRD,0.7264,High,1,InternetService=Fiber optic; Contract=Month-to-month; tenure=8,Month-to-month,8,100.15,0
+4817-VYYWS,0.7257,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,30,100.2,1
+6543-XRMYR,0.7257,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,30,99.7,1
+0524-IAVZO,0.7251,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,30,85.0,1
+8650-RHRKE,0.7248,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,4,29.65,1
+6712-OAWRH,0.723,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,26,91.25,1
+3891-PUQOD,0.723,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,59.2,1
+3292-PBZEJ,0.7205,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,11,111.4,0
+9840-DVNDC,0.7203,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,80.5,1
+7198-GLXTC,0.7195,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,79.0,1
+9279-CJEOJ,0.7194,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,21,95.4,0
+0988-JRWWP,0.7193,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,54.2,0
+3677-IYRBF,0.7187,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,30.4,1
+7587-RZNME,0.7175,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,43.3,1
+4631-OACRM,0.7173,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,15,79.4,1
+5357-TZHPP,0.7173,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,9,84.4,1
+8709-KRDVL,0.7163,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,33,100.0,0
+1471-GIQKQ,0.7157,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.95,0
+0685-MLYYM,0.7155,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.75,1
+5228-EXCET,0.7131,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,13,80.85,1
+8903-XEBGX,0.7126,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,55.3,0
+4706-AXVKM,0.7124,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,11,84.8,1
+9907-SWKKF,0.7123,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,25.05,1
+8699-ASUFO,0.7118,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,7,74.4,1
+3627-FHKBK,0.7116,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,75.3,1
+0258-NOKBL,0.7116,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,90.4,0
+1658-TJVOA,0.7111,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,74.1,0
+6376-GAHQE,0.71,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,77.85,1
+6705-LXORM,0.7099,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,70.05,0
+2325-NBPZG,0.7084,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,74.55,0
+2041-JIJCI,0.7077,High,1,Contract=Month-to-month; tenure_bucket=0-6m; OnlineSecurity=No,Month-to-month,5,64.0,0
+0330-IVZHA,0.7067,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,69.95,1
+3858-VOBET,0.7045,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,23,74.95,1
+6158-HDPXZ,0.7044,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,25.35,0
+1016-DJTSV,0.7027,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,8,69.7,0
+6651-AZVTJ,0.7026,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,49,99.8,1
+1536-HBSWP,0.7025,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.9,0
+4678-DVQEO,0.7025,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,52.2,1
+7054-LGEQW,0.7011,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.95,1
+2672-OJQZP,0.7011,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,44.75,0
+7056-IMHCC,0.7005,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,53,101.9,1
+7912-SYRQT,0.7,High,1,InternetService=Fiber optic; Contract=Month-to-month; tenure=7,Month-to-month,7,75.1,1
+6507-ZJSUR,0.6994,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,23,90.45,0
+0506-LVNGN,0.698,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,75.55,1
+0923-PNFUB,0.6968,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,83.75,1
+4919-IKATY,0.6934,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,84.5,1
+2919-HBCJO,0.6932,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,76.65,1
+0388-EOPEX,0.692,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,74.4,1
+8818-DOPVL,0.6917,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,46,104.45,0
+8938-UMKPI,0.6897,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,47,106.4,1
+6319-IEJWJ,0.6889,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,20,90.2,1
+5339-PXDVH,0.6871,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,90.65,0
+8601-QACRS,0.6852,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,5,50.6,1
+2482-CZGBB,0.684,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,10,70.0,1
+2800-QQUSO,0.6838,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,42,100.3,0
+7571-YXDAD,0.6838,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,74.9,1
+9638-JIQYA,0.6829,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,24.9,0
+6137-NICCO,0.6814,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,94.05,0
+4283-FUTGF,0.6799,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,19,79.85,1
+4873-ILOLJ,0.6796,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,90.35,1
+3585-ISXZP,0.6795,High,1,InternetService=Fiber optic; Contract=Month-to-month; tenure=8,Month-to-month,8,95.65,1
+9643-AVVWI,0.6792,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,80.0,0
+6680-WKXRZ,0.6767,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,74.4,1
+1035-IPQPU,0.6765,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,63,103.5,0
+1895-QTKDO,0.6732,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,43.95,0
+6377-WHAOX,0.6725,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,60,106.15,0
+5103-MHMHY,0.6713,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,45.95,1
+7029-RPUAV,0.6694,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,17,100.45,1
+2860-RANUS,0.6692,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,20,85.8,1
+2025-JKFWI,0.666,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,13,99.0,1
+8676-TRMJS,0.6655,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,75.0,1
+5351-QESIO,0.6653,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,24.2,0
+1475-VWVDO,0.6649,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,74.9,0
+3658-KIBGF,0.6649,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,54.9,1
+4846-WHAFZ,0.6642,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,37,76.5,1
+2665-NPTGL,0.6638,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,26,98.1,0
+8696-JKZNU,0.6623,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,37,76.25,1
+6166-ILMNY,0.6614,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,69.75,1
+9779-DPNEJ,0.6612,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,22,80.15,0
+5480-HPRRX,0.6603,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,25.3,1
+6034-YMTOB,0.6603,High,1,tenure_bucket=0-6m; InternetService=Fiber optic; Contract=Month-to-month,Month-to-month,5,75.65,0
+1077-HUUJM,0.6592,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,71.05,0
+0432-CAJZV,0.6591,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,90.7,0
+6770-XUAGN,0.6559,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,21.0,1
+7534-BFESC,0.6548,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,76.1,1
+2754-XBHTB,0.6546,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,9,77.65,1
+7861-UVUFT,0.6537,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,15,84.3,1
+8620-RJPZN,0.6519,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.7,0
+9054-FOWNV,0.6515,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,22,88.75,0
+8739-WWKDU,0.6505,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,25,89.5,1
+9866-QEVEE,0.6503,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,19,86.0,1
+1622-HSHSF,0.6489,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.55,0
+0581-BXBUB,0.6489,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,4,72.75,0
+0899-LIIBW,0.6478,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,34,100.85,0
+7250-EQKIY,0.6475,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,50.45,1
+8621-MNIHH,0.6471,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,34,94.25,1
+1833-TCXKK,0.6468,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,45,107.75,0
+4512-ZUIYL,0.643,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.0,1
+6175-IRFIT,0.6422,High,1,tenure_bucket=0-6m; InternetService=Fiber optic; Contract=Month-to-month,Month-to-month,5,78.75,0
+8993-PHFWD,0.6407,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,25.25,1
+1379-FRVEB,0.6402,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,15,91.0,0
+2277-DJJDL,0.6396,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,60,99.0,0
+0958-YHXGP,0.6386,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,7,69.9,0
+7855-DIWPO,0.6382,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,21,68.65,0
+9572-WUKSB,0.6377,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,29.9,0
+5144-TVGLP,0.6359,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,38,94.75,0
+2692-PFYTJ,0.6356,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,25.75,0
+0576-WNXXC,0.6343,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,27,95.55,1
+0322-CHQRU,0.6342,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,2,45.35,1
+5331-RGMTT,0.6334,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,54,99.05,0
+6710-HSJRD,0.6327,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,61,114.1,0
+1989-PRJHP,0.6318,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,27,75.5,1
+2187-PKZAY,0.6311,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,12,79.95,0
+0531-ZZJWQ,0.631,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,55,74.0,0
+9167-APMXZ,0.6307,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,22,84.15,0
+3312-UUMZW,0.6304,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,32,98.85,0
+7495-OOKFY,0.6298,High,1,Contract=Month-to-month; InternetService=Fiber optic; tenure=8,Month-to-month,8,80.65,1
+1240-KNSEZ,0.6287,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.1,1
+2369-FEVNO,0.6287,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.9,0
+4412-YLTKF,0.6281,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,27,78.05,1
+7893-IXHRQ,0.6277,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.55,1
+6048-QBXKL,0.6275,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,56.55,0
+6317-YPKDH,0.6272,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,29.95,1
+9692-TUSXH,0.6268,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,18,96.05,1
+8757-TFHHJ,0.6268,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.8,0
+2955-PSXOE,0.6262,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.2,1
+6338-AVWCY,0.6259,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,40.15,1
+7952-OBOYL,0.6256,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,89.85,0
+8785-CJSHH,0.6233,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,60,99.8,0
+8058-DMYRU,0.6216,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,54,90.05,0
+7928-VJYAB,0.6197,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,11,90.6,0
+9048-JVYVF,0.6188,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,69.35,1
+2587-EKXTS,0.6185,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,44,111.5,0
+1092-GANHU,0.618,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,17,76.65,1
+9050-QLROH,0.6168,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,90.7,1
+6821-BUXUX,0.6165,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,13,96.65,1
+9465-RWMXL,0.6154,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,32,78.9,1
+0096-BXERS,0.6154,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,6,50.35,0
+4647-MUZON,0.6151,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,95.95,0
+7603-USHJS,0.6147,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,12,73.75,1
+2452-KDRRH,0.6146,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,67,101.4,0
+7278-CKDNC,0.6144,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,80.5,0
+4547-LYTDD,0.6142,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,16,72.65,1
+3717-OEAUQ,0.614,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,2,70.7,0
+0256-LTHVJ,0.6139,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,28,81.05,1
+5373-SFODM,0.6137,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,36,85.25,1
+3679-XASPY,0.6131,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.45,0
+8160-HOWOX,0.611,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,7,66.85,0
+9732-KPKBW,0.6108,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,53.95,1
+5760-FXFVO,0.6105,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,6,78.95,0
+4360-PNRQB,0.6103,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,75.6,0
+4686-UXDML,0.6098,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,21,99.85,0
+8378-LKJAF,0.6064,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,38,101.15,0
+7748-UMTRK,0.6055,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,30,101.3,0
+3365-SAIGS,0.6047,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,17,83.55,0
+7851-FLGGQ,0.6045,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,44.65,1
+6661-HBGWL,0.6038,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,42,104.75,1
+4667-OHGKG,0.6033,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.3,1
+8714-EUHJO,0.6027,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,31,91.15,1
+6654-QGBZZ,0.6027,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.9,0
+9944-AEXBM,0.6012,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,32,85.65,0
+7279-BUYWN,0.5995,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,41,113.2,1
+1112-CUNAO,0.598,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,15,89.85,1
+6704-UTUKK,0.5974,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,29,45.9,0
+6402-EJMWF,0.5972,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,55.3,0
+5650-YLIBA,0.596,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,31,81.15,0
+1493-AMTIE,0.5959,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.2,1
+0023-XUOPT,0.5947,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,13,94.1,1
+5207-PLSTK,0.5936,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,48.75,0
+0376-YMCJC,0.5928,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,23,90.6,1
+1963-VAUKV,0.5917,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.4,1
+9629-NHXFW,0.591,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.4,0
+1965-DDBWU,0.5908,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,16,89.05,1
+3966-HRMZA,0.5887,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,3,75.05,0
+7460-ITWWP,0.5883,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,45,86.1,0
+2694-CIUMO,0.5861,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,12,79.55,0
+9576-SYUHJ,0.5849,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,37,91.15,0
+0682-USIXD,0.5845,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,21,86.05,0
+6080-TCMYC,0.5838,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,40,81.2,0
+8059-UDZFY,0.5831,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,33,105.35,0
+7129-ACFOG,0.5827,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,5,53.8,0
+2501-XWWTZ,0.5817,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,11,70.2,0
+7853-WNZSY,0.5815,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.75,0
+1894-IGFSG,0.5809,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,22,89.25,1
+9374-YOLBJ,0.5772,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.25,0
+6286-SUUWT,0.5747,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.95,0
+8749-CLJXC,0.5747,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.05,0
+9661-MHUMO,0.5731,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.25,1
+0430-IHCDJ,0.5731,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,15,49.0,0
+3524-WQDSG,0.5718,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,43,99.3,0
+1302-UHBDD,0.5709,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,20,89.95,0
+7529-ZDFXI,0.5694,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,57,89.85,0
+6542-LWGXJ,0.5689,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,25.0,0
+7623-TRNQN,0.5678,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,49.9,1
+7239-HZZCX,0.5677,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.75,1
+3930-ZGWVE,0.5677,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.75,0
+4892-VLANZ,0.5677,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.8,1
+9278-VZKCD,0.567,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,52,109.1,0
+1816-FLZDK,0.5668,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,29.15,0
+9389-ACWBI,0.5658,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,69.95,0
+8393-DLHGA,0.5646,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,25,95.9,1
+2720-FVBQP,0.5643,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,6,48.95,0
+9122-UMROB,0.5635,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.3,0
+4211-MMAZN,0.5635,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.25,1
+4013-GUXND,0.5635,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.8,0
+3976-NLDEZ,0.5635,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.6,0
+2668-TZSPS,0.5635,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.45,0
+7404-JLKQG,0.5634,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,3,57.55,0
+8778-LMWTJ,0.5622,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,74.85,0
+5766-ZJYBB,0.5621,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.4,1
+6331-LWDTQ,0.5588,High,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,10,72.15,1
+0963-ZBDRN,0.5576,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,32,96.2,1
+8849-AYPTR,0.5572,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,33,91.25,0
+6834-NXDCA,0.5559,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,13,23.9,1
+9283-LZQOH,0.5554,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,13,74.4,1
+0082-OQIQY,0.555,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,29,94.2,0
+9962-BFPDU,0.5542,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.05,0
+3090-QFUVD,0.5536,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.3,0
+1335-NTIUC,0.5535,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,9,24.95,0
+5022-JNQEQ,0.5528,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,9,75.85,0
+7881-EVUAD,0.5522,High,1,Contract=Month-to-month; tenure_bucket=0-6m; tenure=2,Month-to-month,2,42.6,1
+9450-TRJUU,0.5517,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,35,83.15,0
+2478-EEWWM,0.5515,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,59,44.3,0
+3312-ZWLGF,0.5508,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,29,79.3,0
+4947-DSMXK,0.5508,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,34,97.7,0
+9286-DOJGF,0.5503,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,38,74.95,1
+1310-QRITU,0.549,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,18,50.3,0
+5606-AMZBO,0.5488,High,1,InternetService=Fiber optic; Contract=Month-to-month; tenure=10,Month-to-month,10,78.15,0
+4840-ORQXB,0.5488,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,56,104.75,0
+1346-UFHAX,0.5479,High,1,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,13,80.0,0
+3932-CMDTD,0.5464,High,1,InternetService=Fiber optic; tenure_bucket=0-6m; OnlineSecurity=No,One year,4,105.65,1
+0310-MVLET,0.5463,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,61,99.15,1
+6173-GOLSU,0.5463,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,67,94.65,0
+5759-RCVCB,0.5462,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,35.2,1
+9851-KIELU,0.5458,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,10,110.1,1
+2606-RMDHZ,0.5456,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,6,30.5,1
+0979-PHULV,0.5455,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,69,99.45,1
+1194-SPVSP,0.5447,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.65,0
+6128-AQBMT,0.5446,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,41,53.95,0
+4818-QIUFN,0.5442,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,20,79.15,1
+6646-QVXLR,0.5438,High,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,62,103.75,1
+6304-IJFSQ,0.5424,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,49.9,1
+2480-SQIOB,0.5423,High,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,4,44.8,0
+2203-GHNWN,0.5413,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,24,79.65,0
+2101-RANCD,0.5411,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,55,73.1,0
+0823-HSCDJ,0.5407,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,52,49.15,1
+5129-JLPIS,0.5406,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,25,105.5,0
+5281-BUZGT,0.5376,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,36,90.85,1
+9992-UJOEL,0.5364,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,50.3,0
+8992-CEUEN,0.5362,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,18.85,0
+1587-FKLZB,0.5342,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,66,99.5,1
+8212-DJRCH,0.5339,High,1,tenure_bucket=0-6m; Contract=Month-to-month; InternetService=Fiber optic,Month-to-month,5,90.35,0
+9537-VHDTA,0.5329,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,51.2,0
+5651-YLPRD,0.5323,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,32,86.1,0
+1541-ETJZO,0.5296,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,62.05,1
+5889-JTMUL,0.528,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,50,95.05,1
+5226-NOZFC,0.5278,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,26,85.75,0
+1236-WFCDV,0.5277,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,14,90.45,1
+0581-MDMPW,0.5264,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,24,88.95,0
+7470-MCQTK,0.523,High,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,13,48.75,1
+7410-YTJIK,0.5226,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,7,75.45,1
+4658-HCOHW,0.5225,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,21,102.8,1
+2700-LUEVA,0.5215,High,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,20.75,0
+3237-AJGEH,0.5186,High,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,31.0,1
+7018-WBJNK,0.512,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,13,78.3,0
+1452-KIOVK,0.5113,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,22,89.1,0
+3207-OYBWH,0.5109,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,57,95.25,1
+2522-AHJXR,0.5105,High,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,60,109.45,0
+6257-RJOHI,0.5085,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,50.8,0
+9369-XFEHK,0.508,High,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,33,80.6,1
+9710-ZUSHQ,0.5065,High,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,37,106.75,1
+1902-XBTFB,0.5061,High,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,22,89.4,1
+4570-QHXHL,0.5054,High,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,9,43.75,0
+7181-OQCUT,0.5044,High,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,21,103.85,0
+2277-VWCNI,0.5039,High,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,48.75,0
+6481-ESCNL,0.5038,High,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,29,100.55,0
+6711-VTNRE,0.5034,High,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,36,87.55,1
+0599-XNYDO,0.4997,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,20,69.8,0
+2309-OSFEU,0.4995,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,10,33.9,1
+4208-UFFGW,0.4983,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,44.95,1
+7503-QQRVF,0.4968,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,16,74.3,1
+2178-PMGCJ,0.4965,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,22,69.7,0
+6557-BZXLQ,0.4951,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,16,69.65,0
+2955-BJZHG,0.4947,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,17,80.85,1
+9508-ILZDG,0.4929,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,34,96.35,0
+5461-QKNTN,0.4916,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,43,94.3,0
+2782-LFZVW,0.4905,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,11,58.95,0
+3923-CSIHK,0.4901,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,50,71.05,1
+5301-GAUUY,0.4893,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,32,80.35,1
+6284-AHOOQ,0.488,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,22,90.5,1
+2971-SGAFL,0.487,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,13,78.75,0
+4690-LLKUA,0.4854,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,17,45.05,1
+8033-VCZGH,0.4851,Watch,1,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=103.95,One year,50,103.95,0
+0363-QJVFX,0.4833,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,32,108.15,1
+7504-UWHNB,0.482,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,25,69.75,0
+0410-IPFTY,0.4816,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,31,83.85,0
+1100-DDVRV,0.4812,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,17,49.8,0
+3069-SSVSN,0.481,Watch,1,tenure=1; tenure_bucket=0-6m; OnlineSecurity=No,One year,1,25.85,0
+1522-VVDMG,0.4806,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,7,89.75,1
+6022-UGGSO,0.4805,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,32,74.4,1
+4760-THGOT,0.4801,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,43,94.1,0
+0749-IRGQE,0.4756,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,13,45.3,0
+5804-HYIEZ,0.4739,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,70,106.05,0
+9767-FFLEM,0.473,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,38,69.5,0
+2911-WDXMV,0.4728,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,80.55,0
+5828-AVIPD,0.4715,Watch,1,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineSecurity=No,One year,19,100.95,1
+4829-AUOAX,0.4709,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,46,96.05,1
+4937-QPZPO,0.4707,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,61,99.9,0
+4581-LNWUM,0.47,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,13,49.15,0
+2386-OWURY,0.4694,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,58,95.3,0
+7067-KSAZT,0.4683,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,65,106.25,1
+3787-TRIAL,0.4679,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,21,26.05,0
+8914-RBTSB,0.4666,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,31,93.8,1
+7876-BEUTG,0.4663,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,15,48.8,0
+9812-GHVRI,0.4661,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,40,83.85,0
+5609-IMCGG,0.4651,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,15,84.35,0
+9079-YEXQJ,0.4647,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,54,111.1,1
+4154-AQUGT,0.4646,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,13,89.05,1
+4067-HLYQI,0.4635,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,33,70.4,0
+9927-DSWDF,0.4626,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,22,104.6,0
+3094-JOJAI,0.4622,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,74.15,0
+7733-UDMTP,0.4593,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,57,55.0,0
+0778-NELLA,0.4585,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,9,34.7,1
+4248-QPAVC,0.458,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,17,85.35,1
+8728-SKJLR,0.4558,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,41,74.25,0
+3567-PQTSO,0.4556,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,53,105.25,0
+7277-OZCGZ,0.4553,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,22,89.05,0
+5016-IBERQ,0.4548,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,23,84.25,0
+2988-PLAHS,0.4528,Watch,1,tenure_bucket=0-6m; OnlineSecurity=No; tenure=3,One year,3,69.95,0
+6815-ABQFQ,0.4527,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,56,107.25,0
+1319-YLZJG,0.4511,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,12,84.6,0
+2190-BCXEC,0.4502,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,40,78.85,0
+1436-ZMJAN,0.45,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,10,67.8,0
+0952-KMEEH,0.4499,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,13,98.15,1
+2227-JRSJX,0.4483,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,21,99.15,0
+3982-XWFZQ,0.4483,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,42,50.25,1
+6729-GDNGC,0.4474,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,20,80.7,0
+4724-WXVWF,0.4468,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,48,95.4,0
+1261-FWTTE,0.4451,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,23,34.65,0
+8805-JNRAZ,0.4446,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,49.2,0
+0486-HECZI,0.4442,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,55,96.75,1
+9819-FBNSV,0.4413,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,37,72.25,0
+4223-WOZCM,0.4396,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,49.95,0
+1357-BIJKI,0.4394,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,50,98.25,0
+9112-WSNPU,0.438,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,35,70.55,0
+1087-UDSIH,0.4377,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,19.6,1
+9420-LOJKX,0.4349,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; StreamingMovies=Yes,Month-to-month,15,99.1,1
+7055-HNEOJ,0.4345,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,55.8,0
+5600-PDUJF,0.4342,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,6,49.5,0
+3197-ARFOY,0.4341,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,19,105.0,0
+3331-HQDTW,0.4338,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,34,109.8,1
+1015-OWJKI,0.4324,Watch,1,tenure=1; tenure_bucket=0-6m; Contract=Month-to-month,Month-to-month,1,19.05,0
+7579-OOPEC,0.4314,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,50.15,1
+0422-UXFAP,0.4308,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,51,98.85,0
+3569-EDBPQ,0.4305,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,84.35,0
+8988-ECPJR,0.4296,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,34,79.6,1
+1809-DMJHQ,0.4295,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,5,46.0,1
+3540-RZJYU,0.4284,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,15,86.2,1
+7426-WEIJX,0.4248,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,60,80.95,0
+6543-CPZMK,0.4231,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,9,29.95,1
+1559-DTODC,0.4231,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,19,25.15,0
+8450-JOVAH,0.4229,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,56.7,1
+3374-LXDEV,0.4228,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,13,89.4,1
+3587-PMCOY,0.4225,Watch,1,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,10,98.9,0
+2604-IJPDU,0.4222,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,20,96.55,0
+4693-VWVBO,0.4218,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,19.55,0
+7251-LJBQN,0.4206,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,40,103.75,0
+9822-WMWVG,0.4188,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,41,106.5,0
+6845-RGTYS,0.4177,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,47,98.75,1
+3594-IVHJZ,0.416,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,20.45,0
+4619-EVPHY,0.415,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,20,91.0,0
+6825-UYPFK,0.4149,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,23,75.6,1
+5575-TPIZQ,0.4129,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,46,89.15,0
+3756-VNWDH,0.4122,Watch,1,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,65,100.75,0
+4256-ZWTZI,0.4108,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,5,51.0,0
+9979-RGMZT,0.4083,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,7,94.05,0
+4468-YDOVK,0.4077,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,5,48.65,0
+1575-KRZZE,0.4058,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,4,55.2,0
+3780-YVMFA,0.4058,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,8,68.55,0
+4983-CLMLV,0.4022,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,52,102.7,0
+0178-CIIKR,0.4021,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,19.95,0
+2108-YKQTY,0.4015,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,50.7,1
+9842-EFSYY,0.4014,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; TechSupport=No,Month-to-month,4,57.2,0
+2279-AXJJK,0.3952,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,52,95.65,0
+4329-YPDDQ,0.3945,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,20,108.2,0
+5438-QMDDL,0.393,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,19,59.8,0
+9381-NDKME,0.3927,Watch,1,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,24,40.65,1
+9512-UIBFX,0.3925,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,18,95.15,1
+5136-GFPMB,0.3924,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,54,89.4,0
+5419-KLXBN,0.3921,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,25,89.15,1
+8623-ULFNQ,0.3916,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,26,66.05,0
+5402-HTOTQ,0.3889,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,16,55.3,0
+4993-JCRGJ,0.3885,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,26,84.3,0
+0730-KOAVE,0.3877,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; StreamingMovies=Yes,Month-to-month,30,94.3,0
+6664-FPDAC,0.3868,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,56,111.95,1
+7854-EKTJL,0.3826,Watch,1,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,19.6,1
+2293-IJWPS,0.3795,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,57,100.75,0
+6559-RAKOZ,0.3781,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,49,97.95,0
+0015-UOCOJ,0.3779,Watch,1,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,7,48.2,0
+3466-RITXD,0.3777,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; TechSupport=No,Month-to-month,26,92.4,0
+0913-XWSCN,0.3776,Watch,1,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,55,85.5,0
+5934-TSSAU,0.3766,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,23,75.3,0
+7124-UGSUR,0.3762,Watch,1,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,61,104.4,1
+4526-ZJJTM,0.3757,Watch,1,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,25,88.4,0
+2924-KHUVI,0.3755,Watch,1,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,56,100.55,0
+4640-UHDOS,0.3744,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,13,55.95,1
+6429-SHBCB,0.3731,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,19,69.6,0
+8840-DQLGN,0.3713,Low,0,InternetService=Fiber optic; Contract=Month-to-month; MultipleLines=Yes,Month-to-month,35,100.5,1
+2252-JHJGE,0.3712,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=104.0,One year,61,104.0,0
+5630-AHZIL,0.3709,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,64.5,0
+0327-WFZSY,0.369,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineSecurity=No,One year,39,100.0,0
+5213-TWWJU,0.3689,Low,0,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,28,91.0,0
+2770-NSVDG,0.3685,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,24,29.1,0
+8713-IGZSO,0.3681,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,24.85,0
+6184-DYUOB,0.368,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,19.6,0
+7134-MJPDY,0.3676,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,66,102.85,0
+2960-NKRSO,0.3655,Low,0,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,24,85.95,0
+2432-TFSMK,0.3649,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,One year,18,89.6,0
+5440-VHLUL,0.3638,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,69,105.2,0
+8985-OOPOS,0.3615,Low,0,tenure=1; tenure_bucket=0-6m; OnlineSecurity=No,One year,1,74.1,0
+0463-WZZKO,0.3607,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,20.75,0
+1169-WCVAK,0.3601,Low,0,Contract=Month-to-month; InternetService=Fiber optic; MultipleLines=Yes,Month-to-month,19,88.8,0
+3594-KADLU,0.36,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,35.1,0
+1174-FGIFN,0.3599,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,28,90.45,0
+4396-KLSEH,0.3563,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,4,19.85,0
+2839-RFSQE,0.3561,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,20.65,1
+3893-JRNFS,0.3553,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,68,39.9,0
+6227-HWPWX,0.3552,Low,0,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,15,69.0,1
+6769-DYBQN,0.3546,Low,0,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,46,85.0,1
+5966-EMAZU,0.3542,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=108.5,One year,64,108.5,0
+6270-OMFIW,0.3534,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,60,94.4,1
+3466-WAESX,0.353,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,16,69.1,0
+1217-VASWC,0.3507,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,43,100.55,0
+3173-NVMPX,0.3503,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,9,55.3,0
+0742-MOABM,0.3499,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,50.05,1
+2391-SOORI,0.3498,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,4,49.35,1
+6946-LMSQS,0.3486,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,25,89.05,1
+2669-QVCRG,0.3482,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,41,81.3,0
+9544-PYPSJ,0.3469,Low,0,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,62,96.1,0
+7410-KTVFV,0.3467,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,18,49.55,1
+6234-PFPXL,0.3467,Low,0,InternetService=Fiber optic; Contract=Month-to-month; MultipleLines=Yes,Month-to-month,22,95.9,0
+4226-KKDON,0.3461,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,8,66.65,0
+7251-XFOIL,0.3428,Low,0,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,61,89.2,0
+0058-EVZWM,0.3421,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,55,89.8,0
+0365-GXEZS,0.3414,Low,0,InternetService=Fiber optic; Contract=Month-to-month; PaymentMethod=Electronic check,Month-to-month,18,78.2,0
+7017-VFULY,0.3413,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,20.1,0
+8158-WPEZG,0.34,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,11,35.65,0
+8190-ZTQFB,0.3395,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,41,51.35,0
+2828-SLQPF,0.3378,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,19,45.0,0
+2070-FNEXE,0.3377,Low,0,InternetService=Fiber optic; Contract=Month-to-month; tenure=7,Month-to-month,7,76.45,1
+6777-TGHTM,0.3369,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=106.95,One year,53,106.95,1
+1205-WNWPJ,0.335,Low,0,Contract=Month-to-month; OnlineSecurity=No; charge_increase=0.0785714285714291,Month-to-month,7,59.5,1
+5136-RGMZO,0.3313,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,31,71.05,0
+0471-ARVMX,0.3279,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,62,104.85,0
+2257-BOVXD,0.3266,Low,0,Contract=Month-to-month; OnlineSecurity=No; MultipleLines=Yes,Month-to-month,14,66.6,0
+7669-LCRSD,0.3264,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,12,56.3,0
+1110-KYLGQ,0.3259,Low,0,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,63,108.25,0
+3313-QKNKB,0.3253,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,59,85.55,1
+1360-XFJMR,0.3247,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,67,109.7,0
+4753-PADAS,0.3238,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,67,105.7,0
+5949-EBSQK,0.3231,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,4,61.45,1
+8433-WPJTV,0.3216,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,65,103.9,0
+0816-TSPHQ,0.3205,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,20.75,0
+4695-VADHF,0.3191,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,18,57.45,1
+3413-CSSTH,0.3187,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,41,55.7,0
+2659-VXMWZ,0.3186,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,67,111.3,1
+6776-TLWOI,0.3183,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,19.85,1
+0431-APWVY,0.3181,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,28,90.1,1
+4701-AHWMW,0.3181,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,55,54.55,1
+7398-LXGYX,0.316,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,44,84.8,0
+1370-GGAWX,0.3158,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,46,94.15,0
+5533-RJFTJ,0.3152,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,49,30.2,0
+1360-JYXKQ,0.3145,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,54,99.1,0
+7764-BDPEE,0.3141,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=3,Month-to-month,3,20.85,0
+9481-SFCQY,0.3137,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,14,59.8,0
+0265-PSUAE,0.3135,Low,0,InternetService=Fiber optic; Contract=Month-to-month; StreamingMovies=Yes,Month-to-month,16,100.7,0
+0959-WHOKV,0.3118,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,42,99.0,0
+2308-STERM,0.3088,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,19.4,0
+1550-LOAHA,0.3086,Low,0,Contract=Month-to-month; InternetService=Fiber optic; OnlineSecurity=No,Month-to-month,32,84.15,1
+2923-ARZLG,0.3079,Low,0,tenure=0; tenure_bucket=0-6m; TotalCharges=0.0,One year,0,19.7,0
+5949-HGVJL,0.3078,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,26,73.05,0
+4945-RVMTE,0.3057,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,28,59.55,0
+3858-XHYJO,0.3055,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=105.75,One year,40,105.75,0
+4905-JEFDW,0.3049,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; TechSupport=No,One year,11,41.6,1
+5469-CTCWN,0.3028,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,61,106.0,1
+9107-UKCKY,0.3028,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,61,79.8,0
+4184-VODJZ,0.3024,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,63,91.35,0
+9700-ISPUP,0.301,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,10,65.5,0
+9103-TCIHJ,0.3004,Low,0,Contract=Month-to-month; TechSupport=No; MultipleLines=Yes,Month-to-month,15,55.7,1
+4660-IRIBM,0.2988,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,18,87.9,0
+1074-AMIOH,0.2987,Low,0,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,53,108.25,0
+2294-DMMUS,0.2986,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,62,70.45,0
+9089-UOWJG,0.2981,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,12,58.35,0
+8495-PRWFH,0.2978,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,42,55.65,0
+9986-BONCE,0.2943,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,4,20.95,1
+9163-GHAYE,0.294,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,15,48.85,0
+3865-ZYKAD,0.2939,Low,0,Contract=Month-to-month; InternetService=Fiber optic; TechSupport=No,Month-to-month,69,84.9,0
+4237-CLSMM,0.2937,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,20.0,0
+0013-MHZWF,0.2932,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,9,69.4,0
+3694-GLTJM,0.2925,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,5,19.65,0
+5482-NUPNA,0.2923,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=4,Month-to-month,4,60.4,1
+0440-QEXBZ,0.2909,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,44,50.15,0
+3018-TFTSU,0.2893,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,12,81.7,1
+0870-VEMYL,0.2893,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,5,53.85,1
+7572-KPVKK,0.289,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,62,104.05,0
+6874-SGLHU,0.2878,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,30,97.0,0
+4672-FOTSD,0.2861,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; MultipleLines=Yes,Month-to-month,12,67.25,0
+5850-BDWCY,0.2861,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,6,20.2,0
+6164-HXUGH,0.2855,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; charge_increase=-0.0333333333333314,Month-to-month,6,19.85,0
+2239-CFOUJ,0.2827,Low,0,tenure=1; tenure_bucket=0-6m; TotalCharges=20.4,One year,1,20.4,0
+1855-CFULU,0.2818,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,4,20.05,0
+8455-HIRAQ,0.2818,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,8,44.45,0
+2139-FQHLM,0.2809,Low,0,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,19,89.95,0
+3794-NFNCH,0.2807,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,30,50.0,0
+1465-LNTLJ,0.2801,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,8,64.4,0
+2087-QAREY,0.2787,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,22,54.7,0
+3680-CTHUH,0.2782,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=116.6,One year,60,116.6,0
+3729-OWRVL,0.2768,Low,0,InternetService=Fiber optic; MonthlyCharges=110.35; PaymentMethod=Electronic check,Two year,65,110.35,0
+2307-FYNNL,0.2768,Low,0,InternetService=Fiber optic; MonthlyCharges=109.05; PaymentMethod=Electronic check,Two year,65,109.05,0
+5921-NGYRH,0.2764,Low,0,InternetService=Fiber optic; Contract=Month-to-month; TechSupport=No,Month-to-month,64,73.55,0
+7957-RYHQD,0.2756,Low,0,Contract=Month-to-month; InternetService=Fiber optic; TechSupport=No,Month-to-month,40,79.2,1
+9327-QSDED,0.2755,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,8,43.55,0
+5140-FOMCQ,0.2736,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=109.15,One year,59,109.15,0
+1051-GEJLJ,0.2734,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; tenure=2,Month-to-month,2,19.5,0
+6583-SZVGP,0.2732,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MonthlyCharges=108.1,Two year,48,108.1,0
+1848-LBZHY,0.2729,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,7,50.3,0
+6733-LRIZX,0.2726,Low,0,InternetService=Fiber optic; MonthlyCharges=108.95; PaymentMethod=Electronic check,Two year,35,108.95,0
+4323-SADQS,0.2724,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,7,34.5,1
+2195-VVRJF,0.2701,Low,0,Contract=Month-to-month; TechSupport=No; StreamingMovies=Yes,Month-to-month,18,59.1,0
+6366-XIVKZ,0.27,Low,0,Contract=Month-to-month; charge_increase=0.3192307692307707; TechSupport=No,Month-to-month,13,63.15,0
+4701-MLJPN,0.2699,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,31,55.25,1
+4819-HJPIW,0.2696,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,18,25.15,0
+6284-KMNUF,0.2681,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,56,98.0,0
+4524-QCSSM,0.2643,Low,0,Contract=Month-to-month; TechSupport=No; StreamingMovies=Yes,Month-to-month,26,44.65,0
+9115-YQHGA,0.2627,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,40,51.1,0
+0668-OGMHD,0.2625,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,21,28.5,0
+9633-DENPU,0.262,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,47,58.6,0
+3896-RCYYE,0.2617,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,67,53.4,0
+1956-YIFGE,0.2604,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,22,100.05,0
+9844-FELAJ,0.2585,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,70,107.9,0
+2750-BJLSB,0.2581,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,47,103.7,0
+3780-DDGSE,0.2578,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,35,76.05,0
+6773-LQTVT,0.2573,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,29,35.65,0
+6483-OATDN,0.2573,Low,0,Contract=Month-to-month; TechSupport=No; charge_increase=-0.1500000000000056,Month-to-month,8,51.3,0
+6854-EXGSF,0.2517,Low,0,Contract=Month-to-month; TechSupport=No; MultipleLines=Yes,Month-to-month,8,65.5,0
+2480-EJWYP,0.2516,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,58,97.8,0
+8053-WWDRO,0.2508,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,6,19.5,1
+1470-PSXNM,0.2501,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineSecurity=No,One year,49,93.65,0
+0733-VUNUW,0.2498,Low,0,Contract=Month-to-month; TechSupport=No; MultipleLines=Yes,Month-to-month,24,55.65,1
+5198-EFNBM,0.2487,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,57,90.65,0
+2843-CQMEG,0.2486,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,24,49.7,0
+2019-HDCZY,0.2471,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineSecurity=No,Two year,63,102.6,0
+6968-MHOMU,0.2448,Low,0,OnlineSecurity=No; StreamingMovies=Yes; TechSupport=No,One year,58,45.0,0
+9701-CDXHR,0.2428,Low,0,InternetService=Fiber optic; Contract=Month-to-month; OnlineSecurity=No,Month-to-month,51,69.15,0
+7054-ENNGU,0.2404,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,9,50.85,0
+0447-BEMNG,0.2399,Low,0,Contract=Month-to-month; TechSupport=No; StreamingMovies=Yes,Month-to-month,48,45.3,1
+2995-UPRYS,0.2396,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,40,99.2,1
+1492-QGCLU,0.2381,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; StreamingMovies=Yes,Month-to-month,53,85.7,0
+2155-AMQRX,0.2374,Low,0,Contract=Month-to-month; OnlineSecurity=No; PaperlessBilling=Yes,Month-to-month,28,54.9,0
+9254-RBFON,0.2356,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,17,98.6,1
+3604-WLABM,0.2345,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; OnlineSecurity=No,Month-to-month,10,54.25,0
+6993-YCOBK,0.2314,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineBackup=No,Two year,60,110.6,0
+9565-JSNFM,0.2309,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,One year,38,70.45,1
+3179-GBRWV,0.2307,Low,0,Contract=Month-to-month; TechSupport=No; StreamingMovies=Yes,Month-to-month,21,64.95,0
+2446-ZKVAF,0.2277,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,18,56.8,0
+4003-FUSHP,0.2276,Low,0,Contract=Month-to-month; OnlineSecurity=No; PaperlessBilling=Yes,Month-to-month,19,61.55,0
+2159-TURXX,0.2267,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; charge_increase=0.9400000000000012,Month-to-month,5,20.05,0
+5951-AOFIH,0.2265,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,33,66.4,0
+1346-PJWTK,0.2264,Low,0,Contract=Month-to-month; InternetService=Fiber optic; charge_increase=0.1852459016393481,Month-to-month,61,94.15,0
+5445-PZWGX,0.2252,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=102.0,One year,62,102.0,1
+3077-RSNTJ,0.224,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; charge_increase=0.7833333333333314,Month-to-month,6,19.7,0
+2778-OCLGR,0.2232,Low,0,Contract=Month-to-month; TechSupport=No; StreamingMovies=Yes,Month-to-month,24,39.1,1
+6473-ULUHT,0.2228,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; StreamingMovies=Yes,Month-to-month,16,84.9,0
+6898-MDLZW,0.2228,Low,0,Contract=Month-to-month; OnlineSecurity=No; is_month_to_month=1,Month-to-month,12,53.75,0
+3675-EQOZA,0.222,Low,0,tenure_bucket=0-6m; Contract=Month-to-month; is_month_to_month=1,Month-to-month,5,20.65,0
+0365-TRTPY,0.2217,Low,0,Contract=Month-to-month; InternetService=Fiber optic; is_month_to_month=1,Month-to-month,37,91.2,0
+7879-CGSFV,0.2215,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=-0.0463636363636368,One year,55,100.9,0
+6713-OKOMC,0.2206,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,10,29.75,0
+7789-CRUVC,0.22,Low,0,Contract=Month-to-month; InternetService=Fiber optic; is_month_to_month=1,Month-to-month,61,94.2,0
+4419-UJMUS,0.2193,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,69,99.35,0
+4160-AMJTL,0.218,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,8,19.65,1
+0719-SYFRB,0.2174,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,12,61.65,1
+8849-GYOKR,0.2138,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=106.55,One year,54,106.55,1
+3011-WQKSZ,0.2122,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; charge_increase=0.128947368421052,Month-to-month,19,20.0,0
+4016-BJKTZ,0.2119,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,25,108.9,0
+6198-PNNSZ,0.2116,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=109.8,One year,56,109.8,0
+0895-LMRSF,0.2113,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,One year,23,64.9,0
+8930-XOTDP,0.2098,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,18,55.95,0
+6297-NOOPG,0.2082,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,70,110.5,0
+6421-SZVEM,0.2079,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=-0.0357142857142918,One year,28,82.85,0
+2129-ALKBS,0.2062,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,40,26.2,0
+2967-MXRAV,0.2059,Low,0,tenure=1; tenure_bucket=0-6m; TotalCharges=18.8,One year,1,18.8,0
+0701-TJSEF,0.2058,Low,0,Contract=Month-to-month; StreamingMovies=Yes; is_month_to_month=1,Month-to-month,9,68.25,0
+9138-EFSMO,0.2057,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,26,78.95,0
+0516-OOHAR,0.2053,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,28,100.35,0
+9378-FXTIZ,0.2038,Low,0,OnlineSecurity=No; StreamingMovies=Yes; TechSupport=No,One year,54,70.15,1
+3325-FUYCG,0.2032,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,28,106.1,1
+7629-WIXZF,0.2029,Low,0,PaymentMethod=Electronic check; TechSupport=No; StreamingMovies=Yes,One year,7,59.1,0
+5155-AZQPB,0.2016,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,28,49.9,0
+2091-MJTFX,0.2015,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,30,51.2,1
+2001-EWBQU,0.2009,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,60,104.7,0
+8970-ANWXO,0.1996,Low,0,OnlineSecurity=No; StreamingMovies=Yes; MultipleLines=Yes,One year,23,73.75,0
+2001-MCUUW,0.1992,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,46,108.65,0
+0484-FFVBJ,0.1973,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,One year,32,64.85,0
+4759-PXTAN,0.197,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,59,80.1,0
+2758-RNWXS,0.1952,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,35,89.2,0
+9480-BQJEI,0.1949,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; TechSupport=No,One year,62,92.3,0
+7266-GSSJX,0.1936,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,11,20.45,0
+4489-SNOJF,0.1935,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,35,72.25,1
+9033-EOXWV,0.1934,Low,0,OnlineSecurity=No; StreamingMovies=Yes; OnlineBackup=No,One year,12,74.05,1
+6497-TILVL,0.1932,Low,0,Contract=Month-to-month; charge_increase=0.6499999999999986; TechSupport=No,Month-to-month,7,50.7,0
+6258-NGCNG,0.1925,Low,0,Contract=Month-to-month; is_month_to_month=1; MultipleLines=Yes,Month-to-month,7,23.5,0
+7356-AYNJP,0.1922,Low,0,tenure_bucket=0-6m; PaymentMethod=Electronic check; tenure=4,One year,4,23.9,0
+9909-DFRJA,0.1909,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=0.6442307692307736,One year,26,95.85,0
+3339-EAQNV,0.19,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,72,97.25,0
+2250-IVBWA,0.1898,Low,0,Contract=Month-to-month; InternetService=Fiber optic; PaymentMethod=Electronic check,Month-to-month,64,81.05,0
+7919-ZODZZ,0.1896,Low,0,OnlineSecurity=No; TechSupport=No; charge_increase=-0.1049999999999897,One year,10,65.9,0
+3623-FQBOX,0.1886,Low,0,Contract=Month-to-month; charge_increase=0.1214285714285701; is_month_to_month=1,Month-to-month,21,19.95,0
+9139-WQQDY,0.1885,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,49,100.45,1
+9788-YTFGE,0.1879,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,7,19.95,0
+7130-CTCUS,0.1868,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,16,54.55,0
+5446-DKWYW,0.1851,Low,0,PaymentMethod=Electronic check; OnlineSecurity=No; TechSupport=No,One year,61,65.2,0
+9402-ROUMJ,0.1848,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=0.4141791044776113,One year,67,100.25,0
+7750-EYXWZ,0.1845,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,12,60.65,0
+9330-VOFSZ,0.1836,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MonthlyCharges=110.8,Two year,60,110.8,0
+9822-BIIGN,0.1832,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; StreamingMovies=Yes,Month-to-month,53,71.85,0
+8166-ORCHU,0.1826,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,33,93.55,0
+6900-RBKER,0.1826,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,Two year,52,89.45,0
+7159-NOKYQ,0.1825,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,67,93.15,0
+8671-KKKOS,0.1823,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,46,45.55,0
+9820-RMCQV,0.1819,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,11,48.55,1
+3847-BAERP,0.1813,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,10,20.9,0
+1744-JHKYS,0.1798,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,34,24.7,0
+9405-GPBBG,0.1797,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MonthlyCharges=110.5,Two year,64,110.5,0
+0048-LUMLS,0.178,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,37,91.2,0
+9039-RBEEE,0.1775,Low,0,Contract=Month-to-month; charge_increase=0.7230769230769312; is_month_to_month=1,Month-to-month,39,48.95,1
+1444-VVSGW,0.1774,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=115.65,One year,70,115.65,1
+2748-MYRVK,0.1773,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,63,99.9,1
+6968-URWQU,0.177,Low,0,OnlineSecurity=No; TechSupport=No; charge_increase=0.7418604651162752,One year,43,56.35,0
+2958-NHPPS,0.1766,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; charge_increase=0.2456521739130472,Month-to-month,23,20.85,0
+9143-CANJF,0.1759,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; charge_increase=0.15625,Month-to-month,24,55.15,0
+5186-EJEGL,0.1755,Low,0,Contract=Month-to-month; is_month_to_month=1; OnlineBackup=No,Month-to-month,9,69.5,0
+8582-KRHPJ,0.175,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,50,35.0,0
+2040-OBMLJ,0.1744,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MultipleLines=Yes,One year,31,81.7,0
+7395-XWZOY,0.1738,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,20,55.0,0
+2972-YDYUW,0.1729,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,57,94.7,0
+5240-CAOYT,0.1728,Low,0,Contract=Month-to-month; InternetService=Fiber optic; is_month_to_month=1,Month-to-month,57,87.55,0
+4830-FAXFM,0.1723,Low,0,Contract=Month-to-month; is_month_to_month=1; MultipleLines=Yes,Month-to-month,19,24.1,0
+3639-XJHKQ,0.1717,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,19,60.6,0
+7311-MQJCH,0.1715,Low,0,tenure_bucket=0-6m; PaymentMethod=Electronic check; tenure=5,One year,5,19.55,0
+4402-FTBXC,0.1715,Low,0,Contract=Month-to-month; InternetService=Fiber optic; TechSupport=No,Month-to-month,54,89.8,0
+6890-PFRQX,0.17,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,18,69.5,0
+0106-UGRDO,0.1698,Low,0,InternetService=Fiber optic; MonthlyCharges=116.0; PaymentMethod=Electronic check,Two year,69,116.0,0
+6075-QMNRR,0.1698,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,52,49.75,0
+5473-KHBPS,0.1697,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,One year,52,95.7,0
+8409-WQJUX,0.1696,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,25,54.2,0
+0743-HRVFF,0.1684,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,51,56.15,0
+7803-XOCCZ,0.1679,Low,0,InternetService=Fiber optic; Contract=Month-to-month; charge_increase=0.8423076923076849,Month-to-month,52,84.05,0
+1784-BXEFA,0.167,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,10,20.55,0
+9097-ZUBYC,0.1663,Low,0,Contract=Month-to-month; OnlineSecurity=No; is_month_to_month=1,Month-to-month,14,48.8,0
+5027-YOCXN,0.1661,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; num_addon_services=6,One year,51,110.05,0
+3181-MIZBN,0.1656,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; charge_increase=0.1625000000000014,Month-to-month,16,19.75,0
+1629-DQQVB,0.1656,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,14,50.1,0
+6766-HFKLA,0.1638,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,56,103.2,0
+4700-UBQMV,0.1631,Low,0,StreamingMovies=Yes; TechSupport=No; OnlineBackup=No,One year,21,75.9,0
+6838-HVLXG,0.1628,Low,0,Contract=Month-to-month; is_month_to_month=1; charge_increase=-0.2583333333333328,Month-to-month,12,20.3,0
+6112-KTHFQ,0.1627,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,13,19.3,0
+9128-CPXKI,0.1622,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,59,95.8,0
+9364-YKUVW,0.1622,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,15,19.8,0
+7036-TYDEC,0.1616,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineSecurity=No,Two year,69,104.0,0
+9586-JGQKH,0.1615,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,64,105.4,0
+8401-EMUWF,0.1612,Low,0,Contract=Month-to-month; TechSupport=No; MultipleLines=Yes,Month-to-month,42,69.4,0
+4190-MFLUW,0.1603,Low,0,Contract=Month-to-month; OnlineSecurity=No; tenure=10,Month-to-month,10,55.2,1
+1707-HABPF,0.16,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,One year,46,91.3,0
+1131-SUEKT,0.1591,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,61,98.45,0
+9025-ZRPVR,0.1582,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,9,18.95,1
+4002-BQWPQ,0.1571,Low,0,Contract=Month-to-month; StreamingMovies=Yes; charge_increase=0.597999999999999,Month-to-month,25,81.75,0
+9972-VAFJJ,0.1563,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,One year,53,94.0,0
+1395-OFUWC,0.1557,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,43,29.3,0
+9308-ANMVE,0.1555,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,47,55.3,0
+4377-VDHYI,0.155,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,32,90.8,0
+3733-UOCWF,0.155,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MultipleLines=Yes,One year,61,85.55,0
+2165-VOEGB,0.155,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=0.3554347826086967,One year,46,105.2,1
+7641-TQFHN,0.1538,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,39,100.55,0
+1852-XEMDW,0.1532,Low,0,Contract=Month-to-month; charge_increase=0.1613636363636317; TechSupport=No,Month-to-month,22,65.05,0
+5271-YNWVR,0.1532,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=113.15,Two year,68,113.15,1
+1386-ZIKUV,0.1527,Low,0,Contract=Month-to-month; charge_increase=0.2999999999999971; is_month_to_month=1,Month-to-month,7,18.95,0
+5236-PERKL,0.1509,Low,0,InternetService=Fiber optic; MonthlyCharges=112.95; StreamingMovies=Yes,Two year,57,112.95,1
+3523-QRQLL,0.1504,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,One year,22,69.5,1
+4785-QRJHC,0.1503,Low,0,OnlineSecurity=No; StreamingMovies=Yes; num_addon_services=5,One year,46,59.9,1
+6383-ZTSIW,0.1498,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; TechSupport=No,One year,39,99.1,0
+9256-JTBNZ,0.1478,Low,0,Contract=Month-to-month; is_month_to_month=1; Dependents=No,Month-to-month,11,20.3,0
+4353-HYOJD,0.1472,Low,0,Contract=Month-to-month; OnlineSecurity=No; charge_increase=0.3629629629629605,Month-to-month,27,49.85,0
+1385-TQOZW,0.1445,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,9,20.45,0
+0997-YTLNY,0.1444,Low,0,Contract=Month-to-month; OnlineSecurity=No; OnlineBackup=No,Month-to-month,19,48.8,0
+6568-POCUI,0.1431,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,45,95.2,0
+0440-UEDAI,0.1422,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,One year,53,94.45,0
+3766-EJLFL,0.1415,Low,0,InternetService=Fiber optic; OnlineBackup=No; MonthlyCharges=109.05,Two year,68,109.05,0
+5808-TOTXO,0.1409,Low,0,tenure_bucket=0-6m; tenure=3; TotalCharges=57.4,One year,3,20.55,0
+1530-ZTDOZ,0.1398,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,49,40.65,0
+7997-EASSD,0.1398,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,One year,63,81.2,0
+3594-UVONA,0.1395,Low,0,StreamingMovies=Yes; MultipleLines=Yes; num_addon_services=6,One year,35,85.95,1
+5709-LVOEQ,0.1391,Low,0,tenure=0; tenure_bucket=0-6m; charge_increase=0.0,Two year,0,80.85,0
+3571-DPYUH,0.1391,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MultipleLines=Yes,One year,58,94.7,0
+0661-KBKPA,0.1379,Low,0,OnlineSecurity=No; StreamingMovies=Yes; OnlineBackup=No,One year,53,78.75,0
+8034-RYTVV,0.1379,Low,0,InternetService=Fiber optic; TechSupport=No; charge_increase=0.798181818181817,One year,55,84.25,0
+7663-CUXZB,0.136,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=113.75,Two year,59,113.75,0
+0257-KXZGU,0.1359,Low,0,Contract=Month-to-month; OnlineSecurity=No; TechSupport=No,Month-to-month,32,62.45,0
+0725-CXOTM,0.1357,Low,0,StreamingMovies=Yes; MultipleLines=Yes; num_addon_services=6,One year,36,89.65,0
+3115-CZMZD,0.1351,Low,0,tenure=0; tenure_bucket=0-6m; TotalCharges=0.0,Two year,0,20.25,0
+4541-RMRLG,0.1349,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,7,19.25,1
+0665-XHDJU,0.1346,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,72,99.4,0
+9013-AQORL,0.1346,Low,0,Contract=Month-to-month; OnlineSecurity=No; StreamingMovies=Yes,Month-to-month,48,45.55,0
+4079-VTGLK,0.1345,Low,0,PaymentMethod=Electronic check; OnlineSecurity=No; OnlineBackup=No,Two year,30,74.85,0
+2323-ARSVR,0.1345,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=111.05,Two year,67,111.05,0
+6734-FQAJX,0.1333,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; avg_monthly_spend=107.04029850746268,Two year,67,105.05,0
+4501-UYKBC,0.1322,Low,0,OnlineSecurity=No; StreamingMovies=Yes; MultipleLines=Yes,One year,46,69.1,0
+9289-LBQVU,0.1311,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.1390625000000085,One year,64,70.15,0
+0516-UXRMT,0.131,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; TechSupport=No,One year,62,92.05,0
+5014-WUQMG,0.1309,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,One year,47,96.1,0
+3096-WPXBT,0.1305,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; TechSupport=No,One year,61,100.7,0
+6784-XYJAE,0.1304,Low,0,PaymentMethod=Electronic check; OnlineSecurity=No; TechSupport=No,One year,36,55.8,0
+2746-DIJLO,0.1295,Low,0,OnlineSecurity=No; TechSupport=No; PaperlessBilling=Yes,One year,41,56.3,0
+9351-HXDMR,0.1294,Low,0,InternetService=Fiber optic; MonthlyCharges=110.9; OnlineBackup=No,Two year,72,110.9,0
+2428-ZMCTB,0.1288,Low,0,Contract=Month-to-month; is_month_to_month=1; Dependents=No,Month-to-month,10,19.75,0
+8819-ZBYNA,0.1282,Low,0,InternetService=Fiber optic; MonthlyCharges=109.1; StreamingMovies=Yes,Two year,58,109.1,0
+5857-XRECV,0.1279,Low,0,tenure_bucket=0-6m; tenure=2; TotalCharges=38.25,One year,2,20.5,0
+8735-NBLWT,0.1278,Low,0,Contract=Month-to-month; charge_increase=-0.0555555555555571; is_month_to_month=1,Month-to-month,9,20.4,0
+1264-FUHCX,0.1278,Low,0,OnlineSecurity=No; StreamingMovies=Yes; PaperlessBilling=Yes,One year,49,56.3,0
+1036-GUDCL,0.1273,Low,0,Contract=Month-to-month; StreamingMovies=Yes; num_addon_services=5,Month-to-month,60,79.05,0
+2212-LYASK,0.127,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,One year,27,45.85,0
+0297-RBCSG,0.1255,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.5157894736842081,One year,19,65.35,0
+9357-UJRUN,0.1248,Low,0,PaymentMethod=Electronic check; MultipleLines=Yes; OnlineBackup=No,One year,24,58.35,0
+7691-XVTZH,0.1245,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,Two year,68,89.95,0
+9367-TCUYN,0.1243,Low,0,Contract=Month-to-month; is_month_to_month=1; TotalCharges=223.6,Month-to-month,12,20.1,0
+7531-GQHME,0.1234,Low,0,Contract=Month-to-month; is_month_to_month=1; Dependents=No,Month-to-month,12,20.05,0
+9931-KGHOA,0.1232,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,46,55.0,0
+7010-ZMVBF,0.1221,Low,0,Contract=Month-to-month; charge_increase=0.6166666666666671; is_month_to_month=1,Month-to-month,18,20.45,0
+9860-LISIZ,0.1219,Low,0,Contract=Month-to-month; charge_increase=0.5500000000000007; is_month_to_month=1,Month-to-month,34,20.35,0
+2930-UOTMB,0.1217,Low,0,Contract=Month-to-month; is_month_to_month=1; charge_increase=0.9177419354838748,Month-to-month,31,65.25,1
+2368-GAKKQ,0.1204,Low,0,InternetService=Fiber optic; MonthlyCharges=113.65; StreamingMovies=Yes,Two year,70,113.65,0
+9972-NKTFD,0.1201,Low,0,Contract=Month-to-month; OnlineSecurity=No; charge_increase=0.4535714285714292,Month-to-month,28,54.65,0
+5025-GOOKI,0.1194,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,20,18.9,0
+4075-JFPGR,0.1188,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; TechSupport=No,One year,51,93.5,0
+1730-VFMWO,0.1176,Low,0,Contract=Month-to-month; OnlineSecurity=No; is_month_to_month=1,Month-to-month,34,50.2,0
+4627-MIHJH,0.1176,Low,0,InternetService=Fiber optic; MonthlyCharges=110.25; StreamingMovies=Yes,Two year,69,110.25,0
+5360-LJCNJ,0.1173,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,71,105.15,0
+8909-BOLNL,0.1167,Low,0,tenure_bucket=0-6m; tenure=3; TotalCharges=52.05,One year,3,21.2,0
+6445-TNRXS,0.1159,Low,0,InternetService=Fiber optic; MonthlyCharges=114.7; StreamingMovies=Yes,Two year,68,114.7,0
+1136-XGEQU,0.1159,Low,0,OnlineSecurity=No; StreamingMovies=Yes; num_addon_services=6,One year,50,84.15,0
+8646-JCOMS,0.1158,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MultipleLines=Yes,One year,66,90.55,0
+3948-FVVRP,0.1157,Low,0,Contract=Month-to-month; OnlineSecurity=No; is_month_to_month=1,Month-to-month,9,54.8,0
+8457-XIGKN,0.1154,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,20,19.6,0
+7233-IOQNP,0.1154,Low,0,Contract=Month-to-month; is_month_to_month=1; OnlineBackup=No,Month-to-month,43,34.0,0
+0289-IVARM,0.1152,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,35,60.55,0
+0377-JBKKT,0.1151,Low,0,Contract=Month-to-month; charge_increase=0.1409090909090977; is_month_to_month=1,Month-to-month,22,57.95,0
+6242-SGYTS,0.1151,Low,0,InternetService=Fiber optic; TechSupport=No; MultipleLines=Yes,One year,62,94.95,0
+9040-KZVWO,0.1148,Low,0,InternetService=Fiber optic; OnlineSecurity=No; TechSupport=No,One year,26,75.5,0
+8591-TKMZH,0.1146,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=-0.0050847457627156,Two year,59,111.1,0
+8780-RSYYU,0.1143,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,25,19.2,0
+5468-BPMMO,0.1137,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; is_month_to_month=1,Month-to-month,46,19.6,0
+1218-VKFPE,0.113,Low,0,Contract=Month-to-month; is_month_to_month=1; avg_monthly_spend=19.4625,Month-to-month,12,19.0,1
+1150-WFARN,0.1128,Low,0,InternetService=Fiber optic; OnlineBackup=No; StreamingMovies=Yes,Two year,67,108.75,1
+2533-QVMSK,0.112,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,61,94.1,1
+9313-QOLTZ,0.1116,Low,0,Contract=Month-to-month; charge_increase=0.9653846153846146; is_month_to_month=1,Month-to-month,26,20.9,0
+3229-USWAR,0.1116,Low,0,StreamingMovies=Yes; OnlineBackup=No; num_addon_services=5,One year,34,79.95,0
+6598-RFFVI,0.1106,Low,0,tenure_bucket=0-6m; tenure=2; TotalCharges=28.3,One year,2,19.3,1
+5161-XEUVX,0.1099,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,37,94.3,0
+0727-BNRLG,0.1098,Low,0,InternetService=Fiber optic; OnlineSecurity=No; charge_increase=-0.0826086956521692,Two year,69,97.65,0
+0536-ACXIP,0.1093,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=109.55,Two year,72,109.55,0
+2798-NYLMZ,0.1086,Low,0,InternetService=Fiber optic; MonthlyCharges=108.55; OnlineBackup=No,Two year,71,108.55,0
+5514-YQENT,0.1076,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; StreamingMovies=Yes,Two year,41,111.15,0
+0134-XWXCE,0.1075,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.5761363636363512,One year,44,74.85,0
+4304-TSPVK,0.1073,Low,0,InternetService=Fiber optic; MonthlyCharges=114.9; StreamingMovies=Yes,Two year,68,114.9,0
+9313-CDOGY,0.1059,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; charge_increase=0.7236842105263186,Month-to-month,38,19.6,0
+4464-JCOLN,0.1059,Low,0,tenure_bucket=0-6m; tenure=2; TotalCharges=35.9,One year,2,19.85,1
+6682-QJDGB,0.1054,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,40,55.25,1
+4946-EDSEW,0.104,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,11,19.25,1
+5081-NWSUP,0.104,Low,0,OnlineSecurity=No; StreamingMovies=Yes; tenure=10,One year,10,64.9,0
+5018-LXQQG,0.104,Low,0,Contract=Month-to-month; StreamingMovies=Yes; OnlineBackup=No,Month-to-month,30,66.3,0
+5537-UXXVS,0.1039,Low,0,Contract=Month-to-month; charge_increase=0.4875000000000007; is_month_to_month=1,Month-to-month,20,19.25,0
+7666-WKRON,0.1034,Low,0,InternetService=Fiber optic; OnlineSecurity=No; PaymentMethod=Electronic check,Two year,39,80.45,1
+7690-KPNCU,0.102,Low,0,StreamingMovies=Yes; TechSupport=No; charge_increase=-0.2101562499999971,One year,64,73.05,0
+9715-WZCLW,0.1018,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; OnlineBackup=No,Two year,71,97.2,0
+0868-VJRDR,0.1012,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; charge_increase=0.8382812499999943,Two year,64,104.05,0
+4332-MUOEZ,0.1005,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; OnlineBackup=No,One year,20,94.3,0
+5442-BXVND,0.1003,Low,0,Contract=Month-to-month; is_month_to_month=1; MultipleLines=Yes,Month-to-month,33,24.25,0
+5671-RQRLP,0.1001,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,70,75.65,0
+3442-ZHHCC,0.0999,Low,0,StreamingMovies=Yes; TechSupport=No; num_addon_services=5,One year,68,76.9,0
+5863-OOKCL,0.0988,Low,0,Contract=Month-to-month; is_month_to_month=1; TotalCharges=163.2,Month-to-month,10,18.85,0
+5619-XZZKR,0.0984,Low,0,tenure_bucket=0-6m; TotalCharges=68.2; tenure=4,One year,4,19.95,0
+7654-YWJUF,0.0978,Low,0,InternetService=Fiber optic; OnlineBackup=No; PaperlessBilling=Yes,One year,43,84.25,0
+2061-VVFST,0.0963,Low,0,Contract=Month-to-month; is_month_to_month=1; Dependents=No,Month-to-month,37,19.5,0
+8400-WZICQ,0.0961,Low,0,Contract=Month-to-month; PaymentMethod=Electronic check; TechSupport=No,Month-to-month,55,55.7,0
+5566-SOEZD,0.0957,Low,0,InternetService=Fiber optic; TechSupport=No; PaperlessBilling=Yes,One year,27,80.65,0
+1097-FSPVW,0.0948,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,42,54.55,0
+5297-MDOIR,0.0943,Low,0,InternetService=Fiber optic; TechSupport=No; OnlineBackup=No,One year,63,81.15,0
+0254-KCJGT,0.094,Low,0,StreamingMovies=Yes; MultipleLines=Yes; num_addon_services=6,One year,52,81.4,0
+0164-APGRB,0.093,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=114.9,Two year,72,114.9,0
+7520-HQWJU,0.0923,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,66,67.45,0
+8089-UZWLX,0.091,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,71,104.05,0
+6797-LNAQX,0.0907,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,70,98.3,1
+9052-DHNKM,0.0906,Low,0,PaymentMethod=Electronic check; charge_increase=0.7057692307692278; TechSupport=No,One year,26,61.55,0
+6194-HBGQN,0.0898,Low,0,charge_increase=0.2441176470588288; num_addon_services=6; MultipleLines=Yes,One year,51,81.15,0
+3301-VKTGC,0.0883,Low,0,InternetService=Fiber optic; TechSupport=No; MultipleLines=Yes,One year,68,85.5,0
+1038-RQOST,0.0881,Low,0,Contract=Month-to-month; is_month_to_month=1; num_protection_services=0,Month-to-month,19,20.6,0
+4378-MYPGO,0.0879,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; TechSupport=No,Two year,68,105.25,0
+2171-UDMFD,0.0871,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,32,19.45,0
+0076-LVEPS,0.087,Low,0,Contract=Month-to-month; is_month_to_month=1; PaperlessBilling=Yes,Month-to-month,29,45.0,0
+9142-XMYJH,0.0867,Low,0,Contract=Month-to-month; is_month_to_month=1; Dependents=No,Month-to-month,29,19.35,0
+9917-KWRBE,0.0867,Low,0,TechSupport=No; charge_increase=0.0280487804878077; num_addon_services=5,One year,41,78.35,0
+5524-KHNJP,0.0866,Low,0,StreamingMovies=Yes; charge_increase=0.4075757575757563; TechSupport=No,One year,33,74.75,0
+9866-OCCKE,0.0863,Low,0,InternetService=Fiber optic; MonthlyCharges=109.75; OnlineBackup=No,Two year,72,109.75,0
+5574-NXZIU,0.0862,Low,0,InternetService=Fiber optic; MonthlyCharges=109.2; StreamingMovies=Yes,Two year,63,109.2,0
+0983-TATYJ,0.0857,Low,0,OnlineSecurity=No; OnlineBackup=No; PaperlessBilling=Yes,One year,33,51.45,0
+5236-XMZJY,0.0855,Low,0,Contract=Month-to-month; TechSupport=No; is_month_to_month=1,Month-to-month,42,59.65,0
+1741-WTPON,0.0854,Low,0,InternetService=Fiber optic; MonthlyCharges=115.85; StreamingMovies=Yes,Two year,56,115.85,0
+0121-SNYRK,0.0853,Low,0,charge_increase=0.421999999999997; OnlineBackup=No; PaperlessBilling=Yes,One year,50,35.4,0
+9070-BCKQP,0.0851,Low,0,InternetService=Fiber optic; MonthlyCharges=110.15; StreamingMovies=Yes,Two year,72,110.15,0
+6848-YLDFR,0.0848,Low,0,OnlineSecurity=No; StreamingMovies=Yes; PaperlessBilling=Yes,One year,58,75.2,0
+8741-LQOBK,0.0846,Low,0,Contract=Month-to-month; TechSupport=No; charge_increase=-0.1728260869565261,Month-to-month,46,35.05,0
+7636-PEPNS,0.0845,Low,0,OnlineSecurity=No; TechSupport=No; OnlineBackup=No,One year,58,44.1,0
+3324-OIRTO,0.0832,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; TechSupport=No,One year,71,104.65,0
+4702-HDRKD,0.083,Low,0,charge_increase=-0.2223880597014869; OnlineBackup=No; StreamingTV=Yes,One year,67,49.35,0
+2408-PSJVE,0.0829,Low,0,Contract=Month-to-month; OnlineSecurity=No; is_month_to_month=1,Month-to-month,44,61.9,0
+2969-WGHQO,0.0824,Low,0,PaymentMethod=Electronic check; TechSupport=No; tenure=7,One year,7,69.45,0
+4737-HOBAX,0.0821,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=-0.1055555555555542,Two year,63,79.8,0
+3396-DKDEL,0.0819,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=115.15,Two year,70,115.15,0
+6933-FHBZC,0.0818,Low,0,OnlineSecurity=No; TechSupport=No; PaperlessBilling=Yes,One year,26,56.05,0
+7032-LMBHI,0.0814,Low,0,TechSupport=No; OnlineBackup=No; MultipleLines=Yes,One year,37,64.65,0
+0373-AIVNJ,0.0812,Low,0,TechSupport=No; tenure=9; Dependents=No,One year,9,39.55,0
+6967-PEJLL,0.0811,Low,0,PaymentMethod=Electronic check; OnlineBackup=No; PaperlessBilling=Yes,One year,37,40.2,0
+7971-HLVXI,0.0804,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,72,84.5,0
+2233-TXSIU,0.0803,Low,0,TechSupport=No; OnlineBackup=No; StreamingTV=Yes,One year,17,44.45,0
+5696-CEIQJ,0.0802,Low,0,InternetService=Fiber optic; OnlineSecurity=No; MonthlyCharges=103.15,Two year,67,103.15,0
+2325-ZUSFD,0.0801,Low,0,StreamingMovies=Yes; TechSupport=No; OnlineBackup=No,One year,57,70.1,1
+8782-NUUOL,0.08,Low,0,StreamingMovies=Yes; num_addon_services=5; OnlineBackup=No,One year,60,79.0,0
+5313-FPXWG,0.0798,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; charge_increase=-0.231372549019607,One year,51,24.6,0
+8727-XDPUD,0.0796,Low,0,OnlineSecurity=No; OnlineBackup=No; TechSupport=No,Two year,37,35.8,0
+7762-ONLJY,0.0786,Low,0,tenure_bucket=0-6m; TotalCharges=94.45; tenure=6,One year,6,19.7,0
+2877-VDUER,0.078,Low,0,OnlineSecurity=No; OnlineBackup=No; StreamingTV=Yes,One year,35,40.9,0
+0980-FEXWF,0.0779,Low,0,OnlineSecurity=No; TechSupport=No; charge_increase=0.896153846153851,One year,26,50.35,0
+1525-LNLOJ,0.0777,Low,0,OnlineSecurity=No; TechSupport=No; OnlineBackup=No,Two year,66,63.3,0
+2511-MORQY,0.0777,Low,0,OnlineSecurity=No; TechSupport=No; OnlineBackup=No,One year,50,54.9,0
+3530-VWVGU,0.0762,Low,0,Contract=Month-to-month; is_month_to_month=1; TotalCharges=400.3,Month-to-month,22,19.9,0
+2926-JEJJC,0.0755,Low,0,PaperlessBilling=Yes; TotalCharges=140.95; tenure=8,One year,8,20.2,0
+9640-ZSLDC,0.0752,Low,0,OnlineSecurity=No; StreamingMovies=Yes; TechSupport=No,One year,53,60.6,0
+3354-OADJP,0.0751,Low,0,OnlineBackup=No; tenure=8; TotalCharges=447.75,One year,8,54.25,0
+1936-UAFEH,0.0747,Low,0,InternetService=Fiber optic; MonthlyCharges=110.25; StreamingMovies=Yes,Two year,68,110.25,0
+7838-LAZFO,0.0746,Low,0,StreamingMovies=Yes; TechSupport=No; num_addon_services=5,One year,45,78.8,0
+5975-BAICR,0.0738,Low,0,StreamingMovies=Yes; TechSupport=No; OnlineBackup=No,One year,36,63.7,0
+1936-CZAKF,0.0734,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.4683673469387699,Two year,49,49.65,0
+3055-VTCGS,0.0729,Low,0,OnlineSecurity=No; StreamingMovies=Yes; TechSupport=No,One year,63,58.55,0
+3926-YZVVX,0.0727,Low,0,OnlineSecurity=No; charge_increase=0.560975609756099; OnlineBackup=No,One year,41,50.05,0
+5753-QQWPW,0.0727,Low,0,PaymentMethod=Electronic check; charge_increase=0.8035714285714235; PaperlessBilling=Yes,One year,28,59.9,0
+2272-WUSPA,0.0726,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=110.75,Two year,72,110.75,0
+8777-PVYGU,0.0725,Low,0,TechSupport=No; OnlineBackup=No; PaperlessBilling=Yes,One year,52,64.3,0
+2676-SSLTO,0.0724,Low,0,OnlineSecurity=No; OnlineBackup=No; charge_increase=0.8642857142857139,Two year,49,66.15,0
+9209-NWPGU,0.0721,Low,0,PaymentMethod=Electronic check; OnlineBackup=No; StreamingTV=Yes,One year,44,65.4,0
+4223-BKEOR,0.072,Low,0,StreamingMovies=Yes; TechSupport=No; OnlineBackup=No,One year,21,64.85,0
+6013-BHCAW,0.0719,Low,0,OnlineSecurity=No; OnlineBackup=No; StreamingMovies=Yes,Two year,61,81.0,0
+5049-MUBWG,0.0714,Low,0,StreamingMovies=Yes; OnlineBackup=No; StreamingTV=Yes,One year,26,75.0,0
+3705-PSNGL,0.0711,Low,0,PaymentMethod=Electronic check; PaperlessBilling=Yes; Dependents=No,One year,45,20.4,1
+5498-IBWPI,0.071,Low,0,OnlineSecurity=No; charge_increase=0.1295454545454575; OnlineBackup=No,One year,66,49.4,0
+4137-JOPHL,0.0706,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,50,89.7,0
+1545-JFUML,0.0701,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; TechSupport=No,Two year,71,99.0,0
+9473-CBZOP,0.0691,Low,0,charge_increase=-0.0874999999999985; TechSupport=No; OnlineBackup=No,One year,28,59.0,0
+2522-WLNSF,0.0685,Low,0,OnlineSecurity=No; OnlineBackup=No; StreamingTV=Yes,One year,34,64.2,0
+7191-ADRGF,0.068,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=-0.0284090909090863,Two year,44,54.3,0
+9906-NHHVC,0.0676,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,Two year,65,53.5,0
+6814-ZPWFQ,0.067,Low,0,charge_increase=0.2803921568627459; MultipleLines=Yes; Dependents=No,One year,51,25.0,0
+5701-GUXDC,0.0668,Low,0,TechSupport=No; OnlineBackup=No; Dependents=No,One year,26,35.4,0
+1131-ALZWV,0.0651,Low,0,MultipleLines=Yes; Dependents=No; TotalCharges=605.25,One year,24,24.6,0
+8573-JGCZW,0.0648,Low,0,PaperlessBilling=Yes; Dependents=No; TotalCharges=351.55,One year,17,19.65,0
+0052-YNYOT,0.0648,Low,0,PaymentMethod=Electronic check; charge_increase=0.4992537313432841; avg_monthly_spend=20.05074626865672,One year,67,20.55,0
+7649-PHJVR,0.0644,Low,0,Dependents=No; TotalCharges=226.8; num_protection_services=0,One year,11,19.5,0
+9746-UGFAC,0.0641,Low,0,charge_increase=0.365909090909092; Dependents=No; TotalCharges=450.65,One year,22,20.85,0
+4359-INNWN,0.0631,Low,0,charge_increase=0.1735294117647079; avg_monthly_spend=19.876470588235293; Dependents=No,One year,17,20.05,0
+0788-DXBFY,0.0628,Low,0,PaymentMethod=Electronic check; charge_increase=0.4327586206896576; PaperlessBilling=Yes,One year,58,19.55,0
+8570-KLJYJ,0.0621,Low,0,TechSupport=No; OnlineBackup=No; MultipleLines=Yes,One year,36,54.45,0
+4560-WQAQW,0.062,Low,0,StreamingMovies=Yes; OnlineBackup=No; MultipleLines=Yes,One year,59,68.7,0
+4981-FLTMF,0.0617,Low,0,Contract=Month-to-month; charge_increase=0.5008771929824576; is_month_to_month=1,Month-to-month,57,65.2,0
+7581-EBBOU,0.0611,Low,0,OnlineSecurity=No; PaperlessBilling=Yes; StreamingTV=Yes,One year,60,70.15,0
+9758-MFWGD,0.061,Low,0,OnlineSecurity=No; TechSupport=No; charge_increase=0.9677083333333308,One year,48,29.9,0
+9637-CDTKZ,0.0607,Low,0,InternetService=Fiber optic; MonthlyCharges=114.1; StreamingMovies=Yes,Two year,72,114.1,0
+0230-UBYPQ,0.0605,Low,0,OnlineBackup=No; Dependents=No; SeniorCitizen=1,One year,63,36.1,0
+0181-RITDD,0.0604,Low,0,InternetService=Fiber optic; MonthlyCharges=108.15; StreamingMovies=Yes,Two year,62,108.15,0
+6461-PPAXN,0.0604,Low,0,charge_increase=0.2071428571428626; OnlineBackup=No; PaperlessBilling=Yes,One year,35,54.95,0
+9298-WGMRW,0.0602,Low,0,InternetService=Fiber optic; MonthlyCharges=115.5; StreamingMovies=Yes,Two year,72,115.5,0
+4227-OJHAL,0.0598,Low,0,TechSupport=No; num_addon_services=5; MultipleLines=Yes,One year,68,73.0,0
+0979-MOZQI,0.0595,Low,0,OnlineSecurity=No; OnlineBackup=No; PaperlessBilling=Yes,Two year,62,39.0,0
+6322-HRPFA,0.0594,Low,0,Contract=Month-to-month; is_month_to_month=1; Partner=Yes,Month-to-month,49,59.6,0
+4376-KFVRS,0.059,Low,0,InternetService=Fiber optic; avg_monthly_spend=117.6138888888889; MonthlyCharges=114.05,Two year,72,114.05,0
+8690-UPCZI,0.0585,Low,0,OnlineBackup=No; MultipleLines=Yes; StreamingTV=Yes,One year,29,69.05,0
+7359-WWYJV,0.0585,Low,0,InternetService=Fiber optic; MonthlyCharges=114.45; StreamingMovies=Yes,Two year,72,114.45,0
+1952-DVVSW,0.0577,Low,0,TotalCharges=184.4; Dependents=No; tenure=10,One year,10,20.1,0
+2320-TZRRH,0.0576,Low,0,Dependents=No; avg_monthly_spend=20.1575; TotalCharges=403.15,One year,20,19.5,0
+8869-TORSS,0.0572,Low,0,charge_increase=0.0083333333333328; OnlineBackup=No; PaperlessBilling=Yes,One year,48,60.35,1
+3251-YMVWZ,0.0569,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,One year,53,24.05,0
+1271-UODNO,0.0568,Low,0,OnlineSecurity=No; OnlineBackup=No; MultipleLines=Yes,Two year,39,53.85,0
+5170-PTRKA,0.0568,Low,0,OnlineBackup=No; PaperlessBilling=Yes; Partner=Yes,One year,49,35.8,0
+2834-JKOOW,0.0568,Low,0,Dependents=No; tenure=15; TotalCharges=693.45,One year,15,45.9,0
+5505-OVWQW,0.0568,Low,0,Dependents=No; TotalCharges=353.65; num_protection_services=0,One year,17,20.15,0
+0628-CNQRM,0.0567,Low,0,OnlineBackup=No; PaperlessBilling=Yes; StreamingTV=Yes,One year,22,67.5,1
+9530-GRMJG,0.0567,Low,0,OnlineSecurity=No; PaymentMethod=Electronic check; StreamingMovies=Yes,Two year,70,84.1,0
+2907-ILJBN,0.0567,Low,0,TotalCharges=233.9; tenure=11; num_protection_services=0,One year,11,20.6,0
+7471-MQPOS,0.0567,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.5105633802816953,One year,71,72.9,0
+1729-VLAZJ,0.0565,Low,0,tenure=10; TotalCharges=411.45; avg_monthly_spend=41.145,One year,10,40.25,0
+4530-NDRKU,0.0564,Low,0,PaymentMethod=Electronic check; charge_increase=0.9107142857142848; PaperlessBilling=Yes,One year,42,19.05,0
+1139-WUOAH,0.0563,Low,0,OnlineSecurity=No; StreamingMovies=Yes; OnlineBackup=No,Two year,57,53.35,0
+1776-SPBWV,0.0562,Low,0,charge_increase=0.0382352941176478; PaperlessBilling=Yes; avg_monthly_spend=20.061764705882357,One year,34,20.1,0
+1122-YJBCS,0.0559,Low,0,TechSupport=No; PaperlessBilling=Yes; Dependents=No,One year,69,53.65,0
+2332-TODQS,0.0559,Low,0,charge_increase=0.6437500000000007; MultipleLines=Yes; Dependents=No,One year,48,25.05,0
+8717-VCTXJ,0.0558,Low,0,PaperlessBilling=Yes; Dependents=No; avg_monthly_spend=19.985714285714284,One year,42,19.55,0
+4877-TSOFF,0.0558,Low,0,StreamingMovies=Yes; num_addon_services=5; MultipleLines=Yes,One year,55,75.75,0
+1929-ZCBHE,0.0556,Low,0,PaymentMethod=Electronic check; OnlineBackup=No; avg_monthly_spend=38.18723404255319,One year,47,40.3,0
+3506-OVLKD,0.0554,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,One year,35,26.2,0
+3982-JGSFD,0.0553,Low,0,PaperlessBilling=Yes; charge_increase=1.0208333333333357; Dependents=No,One year,36,20.35,0
+7338-ERIVA,0.0552,Low,0,OnlineBackup=No; StreamingTV=Yes; DeviceProtection=No,One year,39,45.05,0
+9777-IQHWP,0.0552,Low,0,InternetService=Fiber optic; OnlineBackup=No; StreamingMovies=Yes,Two year,64,93.4,0
+5893-PYOLZ,0.0552,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.8276785714285779,Two year,56,81.8,0
+6872-HXFNF,0.0548,Low,0,OnlineSecurity=No; OnlineBackup=No; MultipleLines=Yes,One year,64,58.35,0
+7279-NMVJC,0.0547,Low,0,charge_increase=0.8911764705882348; Dependents=No; TotalCharges=323.15,One year,17,19.9,0
+6223-DHJGV,0.0546,Low,0,PaperlessBilling=Yes; Dependents=No; TotalCharges=958.1,One year,42,20.65,0
+5820-PTRYM,0.0545,Low,0,num_addon_services=5; MultipleLines=Yes; PaperlessBilling=Yes,One year,56,68.45,0
+5061-PBXFW,0.0544,Low,0,Contract=Month-to-month; is_month_to_month=1; Partner=Yes,Month-to-month,32,61.4,0
+9359-UGBTK,0.0544,Low,0,StreamingMovies=Yes; OnlineBackup=No; PaperlessBilling=Yes,One year,67,72.35,0
+2388-LAESQ,0.0541,Low,0,InternetService=Fiber optic; MonthlyCharges=114.85; StreamingMovies=Yes,Two year,72,114.85,0
+2541-YGPKE,0.0541,Low,0,StreamingMovies=Yes; OnlineBackup=No; Partner=Yes,One year,42,63.7,0
+5204-HMGYF,0.0541,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,One year,49,87.2,0
+5062-CJJKH,0.0538,Low,0,OnlineSecurity=No; TechSupport=No; num_protection_services=0,One year,25,53.65,0
+1133-KXCGE,0.0534,Low,0,Dependents=No; TotalCharges=407.05; num_protection_services=0,One year,18,20.1,0
+6332-FBZRI,0.0528,Low,0,charge_increase=-0.1014925373134332; num_addon_services=5; MultipleLines=Yes,One year,67,69.35,0
+4717-GHADL,0.0526,Low,0,OnlineSecurity=No; StreamingMovies=Yes; num_addon_services=5,Two year,50,79.6,0
+5245-VDBUR,0.0525,Low,0,TechSupport=No; OnlineBackup=No; Dependents=No,One year,52,35.45,0
+2812-REYAT,0.0522,Low,0,PaperlessBilling=Yes; Dependents=No; TotalCharges=923.1,One year,49,20.05,0
+2788-CJQAQ,0.052,Low,0,Dependents=No; TotalCharges=270.2; num_protection_services=0,One year,13,19.45,0
+8015-IHCGW,0.0517,Low,0,InternetService=Fiber optic; PaymentMethod=Electronic check; MonthlyCharges=115.5,Two year,72,115.5,0
+7816-VGHTO,0.0515,Low,0,tenure_bucket=0-6m; OnlineSecurity=No; tenure=6,Two year,6,40.55,0
+3750-YHRYO,0.0513,Low,0,TotalCharges=150.0; tenure=7; Partner=Yes,One year,7,20.65,0
+1023-BQXZE,0.0511,Low,0,TechSupport=No; StreamingMovies=Yes; OnlineBackup=No,Two year,57,74.35,0
+5825-XJOCM,0.0506,Low,0,TechSupport=No; MultipleLines=Yes; PaperlessBilling=Yes,One year,48,64.4,0
+4537-CIBHB,0.0505,Low,0,TotalCharges=172.35; tenure=9; num_protection_services=0,One year,9,20.25,0
+6374-NTQLP,0.0498,Low,0,InternetService=Fiber optic; OnlineBackup=No; StreamingMovies=Yes,Two year,72,104.1,0
+9220-ZNKJI,0.0498,Low,0,InternetService=Fiber optic; OnlineSecurity=No; OnlineBackup=No,Two year,55,88.8,0
+0307-BCOPK,0.0498,Low,0,Dependents=No; TotalCharges=326.65; num_protection_services=0,One year,16,19.05,0
+4648-YPBTM,0.0495,Low,0,OnlineSecurity=No; StreamingMovies=Yes; MultipleLines=Yes,Two year,53,73.9,0
+0866-QLSIR,0.0488,Low,0,PaperlessBilling=Yes; MultipleLines=Yes; Dependents=No,One year,34,64.4,1
+4086-ATNFV,0.0486,Low,0,TechSupport=No; charge_increase=0.7397058823529363; PaperlessBilling=Yes,One year,34,60.8,0
+9483-GCPWE,0.0484,Low,0,TotalCharges=190.25; tenure=9; num_protection_services=0,One year,9,20.1,0
+6685-GBWJZ,0.0482,Low,0,charge_increase=0.1841269841269763; StreamingTV=Yes; Dependents=No,One year,63,70.8,0
+8915-NNTRC,0.0479,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=107.7,Two year,72,107.7,0
+2649-HWLYB,0.047,Low,0,charge_increase=0.3107692307692389; StreamingMovies=Yes; OnlineBackup=No,Two year,65,76.15,0
+7677-SJJJK,0.0462,Low,0,charge_increase=0.65625; TotalCharges=153.95; tenure=8,One year,8,19.9,0
+1265-HVPZB,0.0459,Low,0,TechSupport=No; StreamingTV=Yes; Dependents=No,One year,59,66.4,0
+9534-NSXEM,0.0458,Low,0,PaperlessBilling=Yes; Dependents=No; TotalCharges=595.5,One year,26,20.65,0
+9610-WCESF,0.0455,Low,0,PaymentMethod=Electronic check; OnlineBackup=No; StreamingTV=Yes,Two year,67,43.9,0
+4121-AGSIN,0.0455,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; Partner=Yes,One year,58,24.5,0
+4709-LKHYG,0.045,Low,0,PaymentMethod=Electronic check; TotalCharges=540.05; num_protection_services=0,One year,29,20.0,0
+4973-RLZVI,0.045,Low,0,num_addon_services=5; StreamingTV=Yes; Dependents=No,One year,30,74.65,0
+5266-PFRQK,0.0449,Low,0,charge_increase=0.2423076923076941; PaperlessBilling=Yes; TotalCharges=1071.6,One year,52,20.85,0
+3125-RAHBV,0.0448,Low,0,Dependents=No; TotalCharges=467.15; avg_monthly_spend=21.23409090909091,One year,22,20.3,0
+2088-IEBAU,0.0447,Low,0,PaymentMethod=Electronic check; StreamingMovies=Yes; num_addon_services=7,Two year,68,88.15,0
+8763-KIAFH,0.0446,Low,0,PaperlessBilling=Yes; TotalCharges=583.3; num_protection_services=0,One year,27,20.55,0
+6919-ELBGL,0.0442,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=114.95,Two year,72,114.95,0
+8590-OHDIW,0.0441,Low,0,charge_increase=0.5802631578947377; avg_monthly_spend=19.719736842105263; num_protection_services=0,One year,38,20.3,0
+6527-PZFPV,0.044,Low,0,PaperlessBilling=Yes; avg_monthly_spend=19.56875; TotalCharges=469.65,One year,24,20.8,0
+4654-ULTTN,0.0435,Low,0,StreamingMovies=Yes; OnlineBackup=No; MultipleLines=Yes,Two year,70,74.8,0
+2188-SXWVT,0.0434,Low,0,TechSupport=No; Dependents=No; charge_increase=-0.4455882352941174,One year,34,55.0,0
+1063-DHQJF,0.0431,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingTV=Yes,Two year,69,92.15,0
+3489-VSFRD,0.0429,Low,0,OnlineBackup=No; PaperlessBilling=Yes; Dependents=No,One year,56,60.25,0
+3985-HOYPM,0.0424,Low,0,Dependents=No; avg_monthly_spend=20.213461538461537; num_protection_services=0,One year,26,19.4,0
+2245-ADZFJ,0.0423,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.8209677419354904,Two year,31,80.55,0
+9926-PJHDQ,0.0422,Low,0,OnlineSecurity=No; OnlineBackup=No; TechSupport=No,Two year,72,76.8,0
+8390-FESFV,0.0416,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.7387096774193509,Two year,62,84.5,0
+6096-EGVTU,0.0415,Low,0,charge_increase=-0.0296875000000014; MultipleLines=Yes; num_protection_services=0,One year,64,24.9,0
+3717-FDJFU,0.041,Low,0,tenure_bucket=0-6m; tenure=5; TotalCharges=106.9,Two year,5,20.45,0
+9412-ARGBX,0.0408,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingTV=Yes,Two year,48,95.5,1
+8024-XNAFQ,0.0408,Low,0,InternetService=Fiber optic; MonthlyCharges=107.4; StreamingMovies=Yes,Two year,72,107.4,0
+9720-JJJOR,0.0406,Low,0,TechSupport=No; PaperlessBilling=Yes; Partner=Yes,One year,41,60.3,0
+5924-SNGKP,0.0405,Low,0,PaperlessBilling=Yes; TotalCharges=865.0; has_family=1,One year,41,20.25,0
+5774-QPLTF,0.0404,Low,0,PaperlessBilling=Yes; TotalCharges=938.95; num_protection_services=0,One year,50,20.35,0
+4302-ZYFEL,0.0402,Low,0,charge_increase=0.2152173913043498; PaperlessBilling=Yes; Partner=Yes,One year,69,20.55,0
+8430-TWCBX,0.0402,Low,0,Dependents=No; TotalCharges=1032.05; Partner=Yes,One year,49,20.7,0
+2150-OEGBV,0.0402,Low,0,Dependents=No; num_protection_services=0,One year,27,20.1,0
+5702-KVQRD,0.0401,Low,0,PaymentMethod=Electronic check; OnlineBackup=No; charge_increase=0.4000000000000057,Two year,71,82.55,0
+7216-KAOID,0.0399,Low,0,charge_increase=0.0317073170731703; avg_monthly_spend=19.46829268292683; num_protection_services=0,One year,41,19.5,0
+0263-FJTQO,0.0394,Low,0,OnlineBackup=No; charge_increase=0.7669999999999959; MultipleLines=Yes,Two year,50,70.5,0
+0074-HDKDG,0.0394,Low,0,TechSupport=No; PaperlessBilling=Yes; Partner=Yes,One year,25,61.6,0
+6248-BSHKG,0.0394,Low,0,charge_increase=0.294262295081964; avg_monthly_spend=20.105737704918035; num_protection_services=0,One year,61,20.4,0
+5519-TEEUH,0.0393,Low,0,PaperlessBilling=Yes; num_protection_services=0; TotalCharges=682.15,One year,33,20.15,0
+8809-XKHMD,0.0391,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MultipleLines=Yes,Two year,72,100.55,0
+7632-YUTXB,0.0388,Low,0,num_protection_services=0; TotalCharges=520.1; Partner=Yes,One year,25,20.05,0
+4039-PIMHX,0.0386,Low,0,OnlineSecurity=No; charge_increase=0.8530612244897924; TechSupport=No,Two year,49,49.8,0
+2885-HIJDH,0.0385,Low,0,OnlineBackup=No; StreamingMovies=Yes; num_addon_services=6,Two year,69,86.9,0
+0017-IUDMW,0.0384,Low,0,InternetService=Fiber optic; MonthlyCharges=116.8; StreamingMovies=Yes,Two year,72,116.8,0
+0048-PIHNL,0.038,Low,0,Dependents=No; TotalCharges=900.9; num_protection_services=0,One year,49,20.45,0
+8626-PTQGE,0.0378,Low,0,StreamingMovies=Yes; num_addon_services=5; StreamingTV=Yes,Two year,69,60.05,0
+9968-FFVVH,0.0374,Low,0,num_addon_services=5; MultipleLines=Yes; Dependents=No,One year,63,68.8,0
+9330-DHBFL,0.0368,Low,0,PaperlessBilling=Yes; charge_increase=-0.436956521739134; Partner=Yes,One year,23,66.25,0
+8241-JUIQO,0.0368,Low,0,Dependents=No; num_protection_services=0,One year,61,19.45,0
+9030-QGZNL,0.0363,Low,0,charge_increase=0.6437500000000007; TotalCharges=161.65; Dependents=No,Two year,8,20.85,0
+8873-TMKGR,0.036,Low,0,charge_increase=0.8413793103448306; Dependents=No; num_protection_services=0,One year,29,19.1,0
+1459-QNFQT,0.0359,Low,0,OnlineBackup=No; StreamingMovies=Yes; charge_increase=0.2885714285714229,Two year,70,59.5,0
+6061-GWWAV,0.0358,Low,0,TechSupport=No; StreamingTV=Yes; charge_increase=-0.3987804878048848,One year,41,70.2,0
+6203-HBZPA,0.0357,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,Two year,52,63.9,0
+9824-QCJPK,0.0357,Low,0,Dependents=No; num_protection_services=0; Partner=Yes,One year,36,20.0,0
+7061-OVMIM,0.0357,Low,0,num_protection_services=0; TotalCharges=608.5; Partner=Yes,One year,30,19.55,0
+0019-EFAEP,0.0355,Low,0,InternetService=Fiber optic; TechSupport=No; charge_increase=0.4493055555555543,Two year,72,101.3,0
+0909-SELIE,0.0354,Low,0,StreamingMovies=Yes; num_addon_services=6; MultipleLines=Yes,Two year,61,80.8,0
+5380-XPJNZ,0.0349,Low,0,Dependents=No; TotalCharges=678.2; num_protection_services=0,One year,38,20.05,0
+4955-VCWBI,0.0345,Low,0,charge_increase=0.9779069767441833; num_protection_services=0; TotalCharges=817.95,One year,43,20.0,0
+7375-WMVMT,0.0344,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,71,95.5,0
+0057-QBUQH,0.0342,Low,0,PaymentMethod=Electronic check; charge_increase=0.2127906976744178; MultipleLines=Yes,Two year,43,25.1,0
+6681-ZSEXG,0.034,Low,0,OnlineSecurity=No; TechSupport=No; MultipleLines=Yes,Two year,56,59.5,0
+7369-TRPFD,0.0338,Low,0,Dependents=No; TotalCharges=279.2; num_protection_services=0,One year,19,18.8,0
+6388-TABGU,0.0338,Low,0,charge_increase=-0.1072580645161309; TechSupport=No; has_family=1,One year,62,56.15,0
+4521-WFJAI,0.0337,Low,0,charge_increase=0.1633928571428562; MultipleLines=Yes; PaperlessBilling=Yes,Two year,56,25.95,0
+5324-KTGCG,0.0335,Low,0,PaymentMethod=Electronic check; Dependents=No; num_protection_services=0,One year,71,20.85,0
+5469-NUJUR,0.033,Low,0,charge_increase=0.2921052631578931; PaperlessBilling=Yes; Dependents=No,Two year,19,19.95,0
+5917-RYRMG,0.0329,Low,0,Dependents=No; SeniorCitizen=1; TotalCharges=587.7,One year,32,19.8,0
+1085-LDWAM,0.0329,Low,0,PaperlessBilling=Yes; Partner=Yes; has_family=1,One year,69,20.35,0
+0056-EPFBG,0.0325,Low,0,OnlineBackup=No; PaperlessBilling=Yes; TotalCharges=825.4,Two year,20,39.4,0
+1568-BEKZM,0.0324,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,70,90.05,0
+9919-FZDED,0.0316,Low,0,TechSupport=No; StreamingMovies=Yes; num_addon_services=6,Two year,72,84.1,0
+0164-XAIRP,0.0314,Low,0,charge_increase=-0.0416666666666643; PaperlessBilling=Yes; avg_monthly_spend=19.591666666666665,Two year,24,19.55,0
+3161-ONRWK,0.0312,Low,0,charge_increase=0.3783333333333303; PaperlessBilling=Yes; Partner=Yes,One year,60,65.85,0
+8345-MVDYC,0.0312,Low,0,StreamingMovies=Yes; OnlineBackup=No; num_addon_services=5,Two year,45,81.65,0
+0707-HOVVN,0.0308,Low,0,OnlineSecurity=No; num_addon_services=5; StreamingTV=Yes,Two year,70,75.5,0
+5318-YKDPV,0.0308,Low,0,OnlineBackup=No; StreamingMovies=Yes; num_addon_services=5,Two year,43,79.15,0
+9067-SQTNS,0.03,Low,0,num_protection_services=0; Partner=Yes; has_family=1,One year,44,20.6,0
+7996-BPXHY,0.0299,Low,0,MultipleLines=Yes; tenure=13; PaperlessBilling=Yes,Two year,13,25.0,0
+3487-EARAT,0.0297,Low,0,StreamingMovies=Yes; num_addon_services=5; charge_increase=-0.5042857142857287,One year,70,74.1,0
+3831-YCPUO,0.0297,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=109.5,Two year,72,109.5,0
+4825-FUREZ,0.0295,Low,0,PaymentMethod=Electronic check; charge_increase=0.3571428571428576; Dependents=No,Two year,42,20.25,0
+6418-HNFED,0.0291,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,Two year,51,83.25,0
+8779-YIQQA,0.029,Low,0,TotalCharges=350.1; num_protection_services=0; Partner=Yes,One year,21,19.8,0
+0379-DJQHR,0.0289,Low,0,charge_increase=0.7738805970149087; StreamingMovies=Yes; TechSupport=No,Two year,67,81.35,0
+6080-LNESI,0.0288,Low,0,charge_increase=0.5421568627450988; MultipleLines=Yes; Dependents=No,Two year,51,24.75,0
+0420-TXVSG,0.0288,Low,0,TechSupport=No; MultipleLines=Yes; PaperlessBilling=Yes,Two year,66,66.1,0
+8181-YHCMF,0.0288,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=-0.1264705882352998,Two year,68,60.3,0
+6434-TTGJP,0.0285,Low,0,StreamingMovies=Yes; num_addon_services=5; tenure=10,Two year,10,53.7,0
+9674-EHPPG,0.0283,Low,0,charge_increase=0.3413043478260817; OnlineBackup=No; Dependents=No,Two year,46,40.4,0
+1088-AUUZZ,0.0281,Low,0,StreamingMovies=Yes; num_addon_services=5; MultipleLines=Yes,Two year,56,75.85,0
+6953-PBDIN,0.0281,Low,0,OnlineSecurity=No; num_addon_services=5; MultipleLines=Yes,Two year,70,72.95,0
+6292-TOSSS,0.0279,Low,0,charge_increase=0.9949999999999974; MultipleLines=Yes; Dependents=No,Two year,50,24.9,0
+0513-RBGPE,0.0278,Low,0,OnlineBackup=No; MultipleLines=Yes; PaperlessBilling=Yes,Two year,37,62.8,0
+3649-JPUGY,0.0274,Low,0,OnlineSecurity=No; StreamingMovies=Yes; num_addon_services=6,Two year,72,88.6,0
+5751-USDBL,0.0273,Low,0,OnlineBackup=No; StreamingMovies=Yes; num_addon_services=5,Two year,46,81.0,0
+5666-MBJPT,0.0272,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; Dependents=No,Two year,65,25.1,0
+2987-BJXIK,0.0271,Low,0,StreamingMovies=Yes; TechSupport=No; num_addon_services=6,Two year,70,84.7,0
+6823-SIDFQ,0.0271,Low,0,Dependents=No,One year,28,18.25,0
+4962-CHQPW,0.027,Low,0,num_protection_services=0; TotalCharges=535.05; has_family=1,One year,29,19.85,0
+6698-OXETB,0.0267,Low,0,Dependents=No; TotalCharges=231.45; num_protection_services=0,Two year,11,20.4,0
+7167-PCEYD,0.0267,Low,0,charge_increase=0.2283582089552247; PaperlessBilling=Yes; Dependents=No,Two year,67,19.8,0
+6119-SPUDB,0.0267,Low,0,charge_increase=0.0902173913043498; OnlineBackup=No; Dependents=No,Two year,46,38.25,0
+9648-BCHKM,0.0266,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; TotalCharges=471.35,Two year,18,24.65,0
+6134-KWTBV,0.0264,Low,0,charge_increase=0.3411290322580633; MultipleLines=Yes; Dependents=No,Two year,62,23.4,0
+7560-QJAVJ,0.0264,Low,0,StreamingMovies=Yes; OnlineBackup=No; num_addon_services=5,Two year,70,79.6,0
+7492-TAFJD,0.0264,Low,0,TechSupport=No; tenure=7; TotalCharges=280.0,Two year,7,38.55,0
+6726-NNFWD,0.0262,Low,0,InternetService=Fiber optic; OnlineSecurity=No; StreamingMovies=Yes,Two year,71,89.45,0
+1697-LYYYX,0.026,Low,0,charge_increase=0.3491803278688543; TotalCharges=1143.8; Partner=Yes,One year,61,19.1,0
+7205-BAIAD,0.026,Low,0,charge_increase=-0.082499999999996; PaperlessBilling=Yes; Dependents=No,Two year,40,20.6,0
+4299-OPXEJ,0.0259,Low,0,charge_increase=0.2544642857142882; PaperlessBilling=Yes; Dependents=No,Two year,56,19.55,0
+4213-HKBJO,0.0257,Low,0,charge_increase=0.6666666666666643; MultipleLines=Yes; Dependents=No,Two year,33,25.7,0
+2263-SFSQZ,0.0257,Low,0,charge_increase=0.984313725490196; MultipleLines=Yes; PaperlessBilling=Yes,Two year,51,24.95,0
+0608-JDVEC,0.0257,Low,0,PaymentMethod=Electronic check; Dependents=No; num_protection_services=0,Two year,50,19.8,0
+1090-ESELR,0.0256,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; avg_monthly_spend=105.71597222222222,Two year,72,105.5,0
+9339-FIIJL,0.0254,Low,0,OnlineSecurity=No; StreamingMovies=Yes; charge_increase=0.5069444444444571,Two year,72,85.95,0
+5495-GPSRW,0.0254,Low,0,PaperlessBilling=Yes; Dependents=No; num_protection_services=0,Two year,20,19.7,0
+9073-ZZIAY,0.0253,Low,0,PaymentMethod=Electronic check; StreamingMovies=Yes; num_addon_services=6,Two year,62,86.1,0
+6519-ZHPXP,0.0246,Low,0,InternetService=Fiber optic; StreamingMovies=Yes; MonthlyCharges=108.3,Two year,72,108.3,0
+7337-CINUD,0.0245,Low,0,tenure=8; TotalCharges=159.35; avg_monthly_spend=19.91875,Two year,8,19.5,0
+9385-NXKDA,0.0238,Low,0,TechSupport=No; StreamingMovies=Yes; charge_increase=0.4368055555555514,Two year,72,82.65,0
+9108-EQPNQ,0.0237,Low,0,MultipleLines=Yes; tenure=10; TotalCharges=225.55,Two year,10,26.1,0
+3812-LRZIR,0.0234,Low,0,PaymentMethod=Electronic check; MultipleLines=Yes; num_protection_services=0,Two year,27,24.5,0
+8314-HTWVE,0.0228,Low,0,TotalCharges=144.15; tenure=7; num_protection_services=0,Two year,7,19.85,0
+4500-HKANN,0.0227,Low,0,OnlineSecurity=No; MultipleLines=Yes; Partner=Yes,Two year,23,59.7,0
+1767-CJKBA,0.0225,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,66,25.1,0
+2696-RZVZW,0.0224,Low,0,MultipleLines=Yes; Dependents=No; charge_increase=1.091176470588234,Two year,68,25.05,0
+5057-RKGLH,0.0224,Low,0,tenure=9; TotalCharges=191.1; num_protection_services=0,Two year,9,20.35,0
+5457-COLHT,0.0224,Low,0,charge_increase=0.3231884057971115; StreamingMovies=Yes; num_addon_services=5,Two year,69,80.65,0
+6625-FLENO,0.0223,Low,0,charge_increase=0.3025862068965494; Dependents=No; num_protection_services=0,Two year,58,20.75,0
+8701-DGLVH,0.0223,Low,0,charge_increase=0.0058823529411746; Dependents=No; num_protection_services=0,Two year,51,20.45,0
+0298-XACET,0.0222,Low,0,OnlineSecurity=No; StreamingTV=Yes; charge_increase=1.0846153846153896,Two year,52,50.2,0
+2616-FLVQC,0.0222,Low,0,charge_increase=0.1726562499999993; Dependents=No; avg_monthly_spend=19.37734375,Two year,64,19.55,0
+4735-BJKOU,0.0222,Low,0,charge_increase=0.0287499999999987; Dependents=No; avg_monthly_spend=20.12125,Two year,40,20.15,0
+7401-JIXNM,0.0221,Low,0,StreamingMovies=Yes; num_addon_services=7; StreamingTV=Yes,Two year,54,91.3,0
+0732-OCQOC,0.0216,Low,0,charge_increase=0.622115384615384; MultipleLines=Yes; PaperlessBilling=Yes,Two year,52,25.05,0
+2632-TACXW,0.0215,Low,0,charge_increase=0.7991935483870947; MultipleLines=Yes; Dependents=No,Two year,62,23.65,0
+5063-IUOKK,0.0214,Low,0,Dependents=No; TotalCharges=265.75; num_protection_services=0,Two year,13,19.75,0
+6345-FZOQH,0.0212,Low,0,charge_increase=0.1398550724637672; Dependents=No; avg_monthly_spend=19.76014492753623,Two year,69,19.9,0
+1494-EJZDW,0.0212,Low,0,tenure=10; TotalCharges=220.8; num_protection_services=0,Two year,10,20.15,0
+4751-ERMAN,0.0211,Low,0,OnlineSecurity=No; TechSupport=No; StreamingMovies=Yes,Two year,72,75.4,0
+0839-JTCUD,0.0208,Low,0,StreamingMovies=Yes; num_addon_services=7; StreamingTV=Yes,Two year,66,89.9,0
+3027-YNWZU,0.0208,Low,0,charge_increase=0.2375000000000007; MultipleLines=Yes; Dependents=No,Two year,64,25.0,0
+3865-ZFZIB,0.0207,Low,0,charge_increase=0.8000000000000007; Dependents=No; num_protection_services=0,Two year,19,19.65,0
+2335-GSODA,0.0207,Low,0,OnlineBackup=No; TotalCharges=857.75; avg_monthly_spend=37.29347826086956,Two year,23,40.1,0
+3580-GICBM,0.0206,Low,0,charge_increase=0.5081967213114744; MultipleLines=Yes; PaperlessBilling=Yes,Two year,61,24.2,0
+3200-MNQTF,0.0206,Low,0,num_addon_services=5; MultipleLines=Yes; Dependents=No,Two year,67,70.9,0
+7322-OCWHC,0.0205,Low,0,InternetService=Fiber optic; MultipleLines=Yes; num_addon_services=5,Two year,72,93.05,0
+8532-UEFWH,0.0204,Low,0,charge_increase=-0.1317307692307672; MultipleLines=Yes; num_protection_services=0,Two year,52,25.75,0
+8028-PNXHQ,0.0203,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; num_protection_services=0,Two year,62,24.25,0
+6370-ZVHDV,0.0203,Low,0,charge_increase=-0.1901639344262307; MultipleLines=Yes; Dependents=No,Two year,61,25.3,0
+9548-LERKT,0.0199,Low,0,Dependents=No; avg_monthly_spend=20.13125; num_protection_services=0,Two year,24,19.75,0
+4703-MQYKT,0.0199,Low,0,charge_increase=1.009523809523813; Dependents=No; num_protection_services=0,Two year,21,19.6,0
+9588-YRFHY,0.0199,Low,0,PaperlessBilling=Yes; Dependents=No; TotalCharges=1022.6,Two year,49,19.9,0
+8207-VVMYB,0.0197,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; Dependents=No,Two year,70,26.0,0
+0123-CRBRT,0.0196,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,61,88.1,0
+6349-JDHQP,0.0195,Low,0,charge_increase=0.0462264150943418; Dependents=No; avg_monthly_spend=19.80377358490566,Two year,53,19.85,0
+3088-FVYWK,0.0195,Low,0,charge_increase=0.3405660377358508; MultipleLines=Yes; Partner=Yes,Two year,53,25.55,0
+6701-YVNQG,0.0194,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,72,88.7,0
+7515-LODFU,0.0193,Low,0,charge_increase=0.6434782608695677; Dependents=No; avg_monthly_spend=19.656521739130437,Two year,69,20.3,0
+3967-VQOGC,0.0191,Low,0,charge_increase=-0.178358208955224; MultipleLines=Yes; PaperlessBilling=Yes,Two year,67,24.9,0
+0463-TXOAK,0.019,Low,0,charge_increase=-0.0634615384615386; MultipleLines=Yes; num_protection_services=0,Two year,52,25.6,0
+0559-CKHUS,0.019,Low,0,PaperlessBilling=Yes; Dependents=No; num_protection_services=0,Two year,29,19.55,0
+3454-JFUBC,0.019,Low,0,PaperlessBilling=Yes; Dependents=No; SeniorCitizen=1,Two year,68,20.0,0
+5696-JVVQY,0.0189,Low,0,TechSupport=No; StreamingMovies=Yes; PaperlessBilling=Yes,Two year,48,70.1,0
+9867-XOBQA,0.0183,Low,0,num_addon_services=5; StreamingTV=Yes; TotalCharges=1183.2,Two year,21,53.15,0
+1705-GUHPV,0.0182,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,63,24.2,0
+8292-ITGYJ,0.018,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; num_protection_services=0,Two year,45,24.65,0
+4785-FCIFB,0.0178,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,61,24.4,0
+9135-HSWOC,0.0177,Low,0,charge_increase=-0.20703125; PaperlessBilling=Yes; avg_monthly_spend=19.90703125,Two year,64,19.7,0
+3948-KXDUF,0.0176,Low,0,num_addon_services=5; MultipleLines=Yes; Dependents=No,Two year,66,68.75,0
+8219-VYBVI,0.0175,Low,0,MultipleLines=Yes; num_protection_services=0; has_family=1,Two year,39,25.0,0
+9814-AOUDH,0.0174,Low,0,Dependents=No; avg_monthly_spend=19.82075471698113; TotalCharges=1050.5,Two year,53,19.5,0
+0625-AFOHS,0.0172,Low,0,charge_increase=0.9310344827586228; avg_monthly_spend=19.268965517241377; num_protection_services=0,Two year,29,20.2,0
+2805-AUFQN,0.0171,Low,0,charge_increase=0.7920000000000016; Dependents=No; num_protection_services=0,Two year,25,19.8,0
+4018-PPNDW,0.0171,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; num_protection_services=0,Two year,61,24.1,0
+7717-BICXI,0.0168,Low,0,charge_increase=0.465833333333336; avg_monthly_spend=20.084166666666665; num_protection_services=0,Two year,60,20.55,0
+1047-RNXZV,0.0167,Low,0,Dependents=No; num_protection_services=0; is_auto_pay=0,Two year,43,19.55,0
+2990-IAJSV,0.0167,Low,0,StreamingMovies=Yes; num_addon_services=7; charge_increase=-0.1215277777777714,Two year,72,92.0,0
+3646-ITDGM,0.0165,Low,0,charge_increase=0.9160714285714278; Dependents=No; num_protection_services=0,Two year,56,19.7,0
+4779-ZGICK,0.0164,Low,0,MultipleLines=Yes; num_protection_services=0; Partner=Yes,Two year,48,23.55,0
+0397-ZXWQF,0.0164,Low,0,Dependents=No; num_protection_services=0,Two year,67,20.5,0
+1945-XISKS,0.0163,Low,0,Dependents=No; avg_monthly_spend=19.928358208955224; num_protection_services=0,Two year,67,19.65,0
+6064-ZATLR,0.0163,Low,0,TechSupport=No; Dependents=No; DeviceProtection=No,Two year,27,52.85,0
+7649-SIJJF,0.0163,Low,0,StreamingMovies=Yes; num_addon_services=6; MultipleLines=Yes,Two year,71,80.1,0
+5334-AFQJB,0.0163,Low,0,charge_increase=0.2402777777777771; MultipleLines=Yes; PaperlessBilling=Yes,Two year,72,25.1,0
+1716-LSAMB,0.016,Low,0,OnlineBackup=No; DeviceProtection=No; Partner=Yes,Two year,45,54.65,0
+4698-KVLLG,0.0159,Low,0,charge_increase=0.6215686274509835; Dependents=No; TotalCharges=967.9,Two year,51,19.6,0
+8129-GMVGI,0.0158,Low,0,charge_increase=0.5839285714285722; avg_monthly_spend=19.46607142857143; num_protection_services=0,Two year,56,20.05,0
+8173-RXAYP,0.0158,Low,0,charge_increase=0.84375; TotalCharges=452.55; num_protection_services=0,Two year,24,19.7,0
+6288-CHQJB,0.0158,Low,0,OnlineBackup=No; StreamingMovies=Yes; Partner=Yes,Two year,54,69.95,0
+9537-JALFH,0.0157,Low,0,charge_increase=0.237681159420287; avg_monthly_spend=19.66231884057971; num_protection_services=0,Two year,69,19.9,0
+2266-FUBDZ,0.0156,Low,0,charge_increase=0.7600000000000016; TotalCharges=278.85; num_protection_services=0,Two year,15,19.35,0
+3967-KXAPS,0.0156,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,72,92.3,0
+4012-YCFAI,0.0153,Low,0,PaperlessBilling=Yes; Dependents=No; Partner=Yes,Two year,60,61.35,0
+2954-PIBKO,0.0153,Low,0,OnlineBackup=No; MultipleLines=Yes; PaperlessBilling=Yes,Two year,69,64.15,0
+0040-HALCW,0.0153,Low,0,charge_increase=0.2037037037037024; avg_monthly_spend=20.196296296296296; Partner=Yes,Two year,54,20.4,0
+7998-WNZEM,0.0152,Low,0,StreamingMovies=Yes; charge_increase=0.202816901408454; num_addon_services=6,Two year,71,80.6,0
+7114-AEOZE,0.0152,Low,0,charge_increase=1.0483333333333356; Dependents=No; TotalCharges=1128.1,Two year,60,19.85,0
+4335-UPJSI,0.0151,Low,0,TotalCharges=498.1; num_protection_services=0; has_family=1,Two year,24,19.75,0
+7729-XBTWX,0.015,Low,0,PaperlessBilling=Yes; num_protection_services=0; Partner=Yes,Two year,66,19.75,0
+5296-BFCYD,0.0148,Low,0,PaperlessBilling=Yes; num_protection_services=0; Partner=Yes,Two year,46,20.1,0
+5329-KRDTM,0.0148,Low,0,OnlineSecurity=No; num_addon_services=5; MultipleLines=Yes,Two year,72,77.35,0
+1574-DYCWE,0.0148,Low,0,charge_increase=-0.2215686274509813; num_protection_services=0; TotalCharges=1028.75,Two year,51,19.95,0
+3884-UEBXB,0.0148,Low,0,TechSupport=No; charge_increase=-0.1850746268656706; Partner=Yes,Two year,67,36.15,0
+6848-HJTXY,0.0147,Low,0,charge_increase=0.5656250000000007; Dependents=No; Partner=Yes,Two year,64,19.45,0
+3970-XGJDU,0.0147,Low,0,PaperlessBilling=Yes; charge_increase=1.0766129032258045; Dependents=No,Two year,62,19.2,0
+3470-OBUET,0.0145,Low,0,num_addon_services=5; StreamingTV=Yes; MultipleLines=Yes,Two year,67,74.0,0
+2236-HILPA,0.0144,Low,0,charge_increase=0.997580645161289; avg_monthly_spend=19.65241935483871; Partner=Yes,Two year,62,20.65,0
+8347-GDTMP,0.0143,Low,0,charge_increase=0.2992187499999978; Dependents=No; Partner=Yes,Two year,64,19.45,0
+4940-KHCWD,0.0143,Low,0,Dependents=No; Partner=Yes; PhoneService=No,Two year,60,37.7,0
+1227-UDMZR,0.0142,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,72,91.15,0
+5181-OABFK,0.0141,Low,0,TechSupport=No; PaperlessBilling=Yes; Partner=Yes,Two year,56,61.3,0
+2346-LOCWC,0.014,Low,0,charge_increase=-0.0413793103448298; TotalCharges=1191.4; Partner=Yes,Two year,58,20.5,0
+8711-LOBKY,0.014,Low,0,avg_monthly_spend=20.139830508474574; num_protection_services=0; Partner=Yes,Two year,59,19.85,0
+2824-DXNKN,0.0137,Low,0,OnlineBackup=No; TechSupport=No; PaperlessBilling=Yes,Two year,72,71.45,0
+5727-MYATE,0.0133,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,72,90.8,0
+3795-GWTRD,0.0132,Low,0,charge_increase=0.8222222222222086; num_addon_services=5; StreamingTV=Yes,Two year,63,75.55,0
+2984-RGEYA,0.0132,Low,0,charge_increase=-0.1833333333333335; avg_monthly_spend=19.933333333333334; num_protection_services=0,Two year,69,19.75,0
+6164-HAQTX,0.0132,Low,0,num_addon_services=5; StreamingTV=Yes; Dependents=No,Two year,71,53.95,0
+2892-GESUL,0.0131,Low,0,TotalCharges=309.25; num_protection_services=0; Partner=Yes,Two year,18,19.35,0
+3836-FZSDJ,0.0127,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,71,24.85,0
+9755-JHNMN,0.0126,Low,0,charge_increase=-0.0867346938775455; Dependents=No,Two year,49,67.4,0
+4674-HGNUA,0.0125,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,71,89.9,0
+6169-PPETC,0.0123,Low,0,num_protection_services=0; Partner=Yes; has_family=1,Two year,35,20.5,0
+1709-EJDOX,0.0123,Low,0,num_protection_services=0; avg_monthly_spend=20.18936170212766; Partner=Yes,Two year,47,19.75,0
+2525-GVKQU,0.0123,Low,0,Dependents=No; TotalCharges=1093.0; num_protection_services=0,Two year,60,20.6,0
+8590-YFFQO,0.0122,Low,0,charge_increase=0.3321428571428555; Dependents=No; Partner=Yes,Two year,70,64.95,0
+1403-GYAFU,0.0122,Low,0,charge_increase=0.6178571428571438; avg_monthly_spend=19.432142857142857; Partner=Yes,Two year,70,20.05,0
+4742-TXUEX,0.012,Low,0,charge_increase=0.3531914893617021; num_protection_services=0; Partner=Yes,Two year,47,19.3,0
+9945-PSVIP,0.0119,Low,0,PaperlessBilling=Yes; num_protection_services=0; TotalCharges=383.65,Two year,25,18.7,0
+2075-PUEPR,0.0119,Low,0,num_protection_services=0; Partner=Yes; TotalCharges=1153.25,Two year,55,19.35,0
+6340-DACFT,0.0118,Low,0,TotalCharges=1070.25; Partner=Yes; num_protection_services=0,Two year,50,20.55,0
+6374-AFWOX,0.0118,Low,0,Dependents=No; Partner=Yes; charge_increase=-0.5923913043478279,Two year,46,65.65,0
+1862-QRWPE,0.0117,Low,0,num_protection_services=0; Partner=Yes; TotalCharges=1057.0,Two year,48,20.65,0
+6917-FIJHC,0.0117,Low,0,PaperlessBilling=Yes; MultipleLines=Yes; Dependents=No,Two year,72,26.0,0
+1926-QUZNN,0.0116,Low,0,MultipleLines=Yes; PaperlessBilling=Yes; Dependents=No,Two year,72,25.25,0
+3978-YNKDD,0.0116,Low,0,TotalCharges=467.5; num_protection_services=0; has_family=1,Two year,19,20.85,0
+0962-CQPWQ,0.0115,Low,0,num_protection_services=0; Partner=Yes; has_family=1,Two year,62,20.3,0
+2925-VDZHY,0.0114,Low,0,StreamingMovies=Yes; num_addon_services=7; MultipleLines=Yes,Two year,72,88.7,0
+9430-NKQLY,0.0114,Low,0,charge_increase=0.2277777777777814; MultipleLines=Yes; PaperlessBilling=Yes,Two year,72,25.1,0
+5845-BZZIB,0.0111,Low,0,num_protection_services=0; Partner=Yes; has_family=1,Two year,35,20.1,0
+8338-QIUNR,0.011,Low,0,OnlineBackup=No; MultipleLines=Yes; PaperlessBilling=Yes,Two year,72,66.5,0
+9950-MTGYX,0.011,Low,0,PaperlessBilling=Yes; Partner=Yes; TotalCharges=487.95,Two year,28,20.3,0
+3508-VLHCZ,0.011,Low,0,StreamingMovies=Yes; num_addon_services=7; StreamingTV=Yes,Two year,71,90.55,0
+7157-SMCFK,0.0109,Low,0,num_protection_services=0; TotalCharges=1124.2; has_family=1,Two year,61,19.75,0
+5803-NQJZO,0.0109,Low,0,MultipleLines=Yes; num_addon_services=5; PaperlessBilling=Yes,Two year,72,67.8,0
+3511-BFTJW,0.0108,Low,0,TechSupport=No; charge_increase=0.125; PhoneService=No,Two year,72,38.5,0
+4312-KFRXN,0.0107,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,72,25.4,0
+0301-FIDRB,0.0105,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,Two year,72,63.8,0
+2230-XTUWL,0.0104,Low,0,num_protection_services=0; TotalCharges=883.35; Partner=Yes,Two year,48,19.55,0
+9372-TXXPS,0.0103,Low,0,Dependents=No; Partner=Yes; has_family=1,Two year,60,59.85,0
+1820-DJFPH,0.01,Low,0,charge_increase=0.311805555555555; MultipleLines=Yes; PaperlessBilling=Yes,Two year,72,24.05,0
+1830-IPXVJ,0.01,Low,0,Partner=Yes; num_protection_services=0; has_family=1,Two year,61,19.75,0
+2169-RRLFW,0.0099,Low,0,MultipleLines=Yes; Dependents=No; Partner=Yes,Two year,71,25.6,0
+9365-CSLBQ,0.0098,Low,0,MultipleLines=Yes; charge_increase=1.0457746478873275; num_protection_services=0,Two year,71,24.35,0
+3400-ESFUW,0.0097,Low,0,Partner=Yes; has_family=1; DeviceProtection=No,Two year,55,57.55,1
+7606-BPHHN,0.0096,Low,0,PaperlessBilling=Yes; Dependents=No; num_protection_services=0,Two year,72,19.8,0
+8224-KDLKN,0.0096,Low,0,charge_increase=0.8486111111111114; MultipleLines=Yes; num_protection_services=0,Two year,72,25.0,0
+8735-SDUFN,0.0094,Low,0,MultipleLines=Yes; Dependents=No; num_protection_services=0,Two year,72,24.3,0
+7602-DBTOU,0.009,Low,0,Dependents=No; avg_monthly_spend=19.950704225352112; num_protection_services=0,Two year,71,19.6,0
+1555-HAPSU,0.0088,Low,0,charge_increase=0.4704225352112665; MultipleLines=Yes; Partner=Yes,Two year,71,23.9,0
+7408-OFWXJ,0.0088,Low,0,StreamingMovies=Yes; num_addon_services=7; StreamingTV=Yes,Two year,72,89.8,0
+9114-DPSIA,0.0087,Low,0,StreamingMovies=Yes; num_addon_services=6; MultipleLines=Yes,Two year,72,81.0,0
+0174-QRVVY,0.0086,Low,0,MultipleLines=Yes; Partner=Yes; num_protection_services=0,Two year,71,25.35,0
+0769-MURVM,0.0084,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,Two year,72,65.7,0
+3642-BYHDO,0.0084,Low,0,charge_increase=0.331690140845069; avg_monthly_spend=19.56830985915493; num_protection_services=0,Two year,71,19.9,0
+3563-SVYLG,0.0084,Low,0,Partner=Yes; has_family=1,Two year,68,62.65,0
+0794-YVSGE,0.0082,Low,0,charge_increase=0.8395833333333336; avg_monthly_spend=19.460416666666667; num_protection_services=0,Two year,72,20.3,0
+8165-ZJRNM,0.0082,Low,0,charge_increase=0.4270833333333321; MultipleLines=Yes; num_protection_services=0,Two year,72,23.75,0
+8580-QVLOC,0.0081,Low,0,StreamingMovies=Yes; num_addon_services=7; StreamingTV=Yes,Two year,72,92.45,1
+0402-OAMEN,0.008,Low,0,charge_increase=0.7125000000000021; MultipleLines=Yes; num_protection_services=0,Two year,72,24.45,0
+6365-HITVU,0.0076,Low,0,StreamingMovies=Yes; num_addon_services=6; StreamingTV=Yes,Two year,71,87.25,0
+3910-MRQOY,0.0075,Low,0,Dependents=No; num_protection_services=0; Partner=Yes,Two year,72,19.4,0
+6283-GITPX,0.0074,Low,0,num_addon_services=5; StreamingTV=Yes; PaperlessBilling=Yes,Two year,71,76.9,0
+3071-MVJCD,0.0074,Low,0,num_addon_services=6; MultipleLines=Yes; StreamingTV=Yes,Two year,72,82.3,0
+3429-IFLEM,0.0071,Low,0,num_addon_services=5; StreamingTV=Yes; Dependents=No,Two year,71,77.35,0
+1927-QEWMY,0.007,Low,0,Dependents=No; Partner=Yes; num_protection_services=0,Two year,72,20.5,0
+0480-KYJVA,0.0066,Low,0,MultipleLines=Yes; Partner=Yes; num_protection_services=0,Two year,72,24.25,0
+9286-BHDQG,0.0063,Low,0,PhoneService=No; MultipleLines=No phone service; Partner=Yes,Two year,72,45.25,0
+0562-FGDCR,0.0063,Low,0,num_addon_services=5; StreamingTV=Yes; MultipleLines=Yes,Two year,72,74.55,0
+4277-BWBML,0.0062,Low,0,num_protection_services=0; Partner=Yes; has_family=1,Two year,72,19.95,0
+4821-WQOYN,0.006,Low,0,PaperlessBilling=Yes; Partner=Yes; num_protection_services=0,Two year,72,20.1,0
+4086-WITJG,0.0059,Low,0,Partner=Yes; num_protection_services=0; has_family=1,Two year,71,19.7,0
+1166-PQLGG,0.0057,Low,0,num_protection_services=0; Partner=Yes; has_family=1,Two year,72,19.55,0
+3913-FCUUW,0.0057,Low,0,num_addon_services=5; MultipleLines=Yes; PaperlessBilling=Yes,Two year,72,70.45,0
+8619-IJNDK,0.0046,Low,0,charge_increase=0.769718309859158; Partner=Yes; has_family=1,Two year,71,64.05,0
