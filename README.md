@@ -89,6 +89,12 @@ data/Telco-Customer-Churn.csv
 | `cv_benchmark.csv`, `threshold_sweep.csv`, `risk_tiers.csv`, `feature_drivers.csv` | Supporting tables |
 | `figures/` | ROC curve, confusion matrix, SHAP summary and bar charts |
 
+## Live dashboard
+
+`docs/index.html` is the same dashboard, published with GitHub Pages
+(Settings → Pages → Deploy from a branch → `main`, folder `/docs`):
+https://adityajoshi13.github.io/customer-churn-prediction/
+
 ## Limitations
 
 - One public dataset, one snapshot in time: no time-based validation, so real-world

@@ -66,7 +66,12 @@ All model figures are on the 20% held-out test set ({m['dataset']['test_rows']} 
 {targets.head(25).to_html(index=False)}
 </body></html>"""
     (REPORTS / "dashboard.html").write_text(html)
-    print("Wrote", REPORTS / "dashboard.html")
+    # GitHub Pages serves the docs/ folder; .nojekyll publishes the file as it is
+    docs = REPORTS.parent / "docs"
+    docs.mkdir(exist_ok=True)
+    (docs / "index.html").write_text(html)
+    (docs / ".nojekyll").touch()
+    print("Wrote", REPORTS / "dashboard.html", "and docs/index.html")
 
 
 if __name__ == "__main__":
